@@ -8,7 +8,9 @@ class ProductPublic(BaseModel):
 
     id: int
     name: str
+    code: str | None
     category: str
+    category_slug: str | None
     size: str | None
     unit: str
     description: str | None

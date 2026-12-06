@@ -12,7 +12,9 @@ class Product(Base):
 
     id: Mapped[int] = mapped_column(BigInteger, primary_key=True)
     name: Mapped[str] = mapped_column(Text)
+    code: Mapped[str | None] = mapped_column(Text)
     category: Mapped[str] = mapped_column(Text)
+    category_slug: Mapped[str | None] = mapped_column(Text)
     size: Mapped[str | None] = mapped_column(Text)
     price: Mapped[Decimal | None] = mapped_column(Numeric(10, 2))
     unit: Mapped[str] = mapped_column(Text, default="piece")
