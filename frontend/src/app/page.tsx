@@ -210,7 +210,7 @@ export default async function Home() {
         </section>
       </main>
 
-      {/* Footer */}
+            {/* Footer */}
       <footer className="bg-ink py-10 text-cream/70">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-5 text-sm md:flex-row">
           <div className="flex items-center gap-3">
@@ -220,7 +220,12 @@ export default async function Home() {
           <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className="hover:text-cream">
             Instagram @indian_silicon_industry
           </a>
-          <p>© {new Date().getFullYear()} Indian Silicon Industry. All rights reserved.</p>
+          <div className="flex items-center gap-4">
+            <p>© {new Date().getFullYear()} Indian Silicon Industry</p>
+            <a href="/admin" className="text-cream/40 underline-offset-4 hover:text-cream hover:underline">
+              Owner login
+            </a>
+          </div>
         </div>
       </footer>
 
