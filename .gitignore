@@ -221,3 +221,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Next.js frontend lib folder must be included (Python template ignores lib/)
+!frontend/src/lib/
