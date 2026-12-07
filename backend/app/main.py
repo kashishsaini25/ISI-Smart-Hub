@@ -5,14 +5,15 @@ from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
+from app.admin_routes import router as admin_router
 from app.database import get_db
 from app.models import Product
 from app.schemas import ProductPublic
 
 app = FastAPI(
     title="ISI Smart Hub API",
-    description="Backend for ISI (Indian Silicon Industry): catalog, AI assistant, billing, stock and reminders",
-    version="0.3.0",
+    description="Backend for ISI (Indian Silicon Industry): catalog, owner panel, billing, stock and reminders",
+    version="0.4.0",
 )
 
 # Website addresses allowed to call this API.
@@ -29,6 +30,9 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+# Owner-only routes (login, stock manager)
+app.include_router(admin_router)
 
 
 @app.get("/")
