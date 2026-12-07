@@ -1,3 +1,5 @@
+import os
+
 from fastapi import Depends, FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy import select
@@ -10,12 +12,20 @@ from app.schemas import ProductPublic
 app = FastAPI(
     title="ISI Smart Hub API",
     description="Backend for ISI (Indian Silicon Industry): catalog, AI assistant, billing, stock and reminders",
-    version="0.2.0",
+    version="0.3.0",
 )
+
+# Website addresses allowed to call this API.
+# Locally: localhost. Live: set ALLOWED_ORIGINS on the server (comma-separated).
+allowed_origins = [
+    origin.strip()
+    for origin in os.getenv("ALLOWED_ORIGINS", "http://localhost:3000").split(",")
+    if origin.strip()
+]
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"],  # the website address (we'll add the live one later)
+    allow_origins=allowed_origins,
     allow_methods=["*"],
     allow_headers=["*"],
 )
@@ -35,8 +45,8 @@ def health():
 def list_products(category: str | None = None, db: Session = Depends(get_db)):
     query = select(Product).where(Product.is_active.is_(True))
     if category:
-        query = query.where(Product.category == category)
-    return db.scalars(query.order_by(Product.id)).all()
+        query = query.where(Product.category_slug == category)
+    return db.scalars(query.order_by(Product.category, Product.id)).all()
 
 
 @app.get("/products/{product_id}", response_model=ProductPublic)
