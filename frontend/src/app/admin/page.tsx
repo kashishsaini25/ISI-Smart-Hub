@@ -64,7 +64,7 @@ export default function AdminStockPage() {
     <div>
       {/* Top bar */}
       <header className="sticky top-0 z-30 border-b border-sand/50 bg-cream/95 backdrop-blur">
-        <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-5 py-3">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-3">
           <div className="flex items-center gap-3">
             <Image src="/images/logo/isi-logo.png" alt="ISI logo" width={40} height={40} className="rounded-full" />
             <div className="leading-tight">
@@ -72,7 +72,13 @@ export default function AdminStockPage() {
               <p className="text-xs text-ink/60">Stock manager</p>
             </div>
           </div>
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
+            <a
+              href="/admin/entries"
+              className="rounded-full bg-terracotta px-4 py-2 text-sm font-semibold text-cream hover:bg-terracotta-dark"
+            >
+              🤖 Smart entries
+            </a>
             <a href="/" target="_blank" className="rounded-full border border-sand px-4 py-2 text-sm hover:border-terracotta">
               View website
             </a>
@@ -87,6 +93,20 @@ export default function AdminStockPage() {
       </header>
 
       <main className="mx-auto max-w-6xl px-5 py-8">
+        {/* Quick link to smart entries */}
+        <a
+          href="/admin/entries"
+          className="mb-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl border-2 border-terracotta/40 bg-white/80 p-5 transition hover:border-terracotta"
+        >
+          <div>
+            <p className="font-serif text-2xl">Add a sale or new stock</p>
+            <p className="text-sm text-ink/60">
+              📸 Upload a bill · 🎤 Speak · ⌨️ Type. The AI fills it in, and you check and confirm.
+            </p>
+          </div>
+          <span className="rounded-full bg-terracotta px-5 py-2.5 text-sm font-semibold text-cream">Open Smart entries →</span>
+        </a>
+
         {/* Summary cards */}
         <div className="grid gap-4 sm:grid-cols-3">
           <div className="rounded-2xl border border-sand/60 bg-white/70 p-5">
