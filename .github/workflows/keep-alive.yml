@@ -1,0 +1,23 @@
+name: Keep services awake
+
+on:
+  schedule:
+    - cron: "0 3 * * *"   # every day at 03:00 UTC = 8:30 AM India time
+  workflow_dispatch:       # lets you run it manually with a button
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping backend and database
+        run: |
+          for i in 1 2 3; do
+            if curl --fail --silent --max-time 90 https://isi-smart-hub-api.onrender.com/health/db; then
+              echo ""
+              echo "Backend and database are awake"
+              exit 0
+            fi
+            echo "Attempt $i failed, trying again in 30 seconds..."
+            sleep 30
+          done
+          exit 1

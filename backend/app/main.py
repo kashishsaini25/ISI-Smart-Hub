@@ -2,7 +2,7 @@ import os
 
 from fastapi import Depends, FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
-from sqlalchemy import select
+from sqlalchemy import select, text
 from sqlalchemy.orm import Session
 
 from app.admin_routes import router as admin_router
@@ -12,8 +12,8 @@ from app.schemas import ProductPublic
 
 app = FastAPI(
     title="ISI Smart Hub API",
-    description="Backend for ISI (Indian Silicon Industry): catalog, owner panel, billing, stock and reminders",
-    version="0.4.0",
+    description="Backend for ISI (Indian Silicon Industry): catalog, owner panel, stock and smart entries",
+    version="0.5.0",
 )
 
 # Website addresses allowed to call this API.
@@ -43,6 +43,13 @@ def home():
 @app.get("/health")
 def health():
     return {"status": "ok"}
+
+
+@app.get("/health/db")
+def health_db(db: Session = Depends(get_db)):
+    """Touches the database so the free Supabase project never pauses."""
+    db.execute(text("select 1"))
+    return {"status": "ok", "database": "awake"}
 
 
 @app.get("/products", response_model=list[ProductPublic])
