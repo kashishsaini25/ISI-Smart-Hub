@@ -1,0 +1,2666 @@
+{
+ "/images/products/ceiling-tiles/ct-01.jpg": {
+  "looks_like": "A square white ceiling tile featuring four identical recessed square panels with stepped borders.",
+  "pattern": "stepped squares",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "ceiling tile",
+   "square panel",
+   "recessed design",
+   "white tile",
+   "geometric pattern",
+   "interior decor",
+   "mould"
+  ]
+ },
+ "/images/products/ceiling-tiles/ct-02.jpg": {
+  "looks_like": "A square white ceiling tile featuring a geometric pattern of nested triangles radiating from the center.",
+  "pattern": "nested triangles",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "ceiling tile",
+   "geometric",
+   "3D wall panel",
+   "mould",
+   "square",
+   "triangular pattern",
+   "white tile"
+  ]
+ },
+ "/images/products/ceiling-tiles/ct-03.jpg": {
+  "looks_like": "A square white ceiling tile featuring a repeating 3D pattern of concentric circles and curved arches.",
+  "pattern": "concentric circles and arches",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "ceiling tile",
+   "3D wall panel",
+   "geometric design",
+   "concentric circles",
+   "decorative tile",
+   "white panel",
+   "mould"
+  ]
+ },
+ "/images/products/ceiling-tiles/ct-04.jpg": {
+  "looks_like": "A square white ceiling tile divided into four distinct quadrants, each featuring a different geometric embossed pattern.",
+  "pattern": "geometric quadrants",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "ceiling tile",
+   "wall panel",
+   "geometric design",
+   "mould",
+   "white panel",
+   "decorative tile",
+   "3D wall art"
+  ]
+ },
+ "/images/products/ceiling-tiles/ct-05.jpg": {
+  "looks_like": "A square white ceiling tile featuring a central concave cross design with smooth, curved edges.",
+  "pattern": "concave cross",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "ceiling tile",
+   "3D wall panel",
+   "white square tile",
+   "geometric design",
+   "interior decor",
+   "mould design",
+   "ceiling panel"
+  ]
+ },
+ "/images/products/ceiling-tiles/ct-06.jpg": {
+  "looks_like": "A square white ceiling tile featuring a repeating geometric pattern of recessed squares and curved borders.",
+  "pattern": "geometric grid",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "ceiling tile",
+   "3D wall panel",
+   "geometric design",
+   "square pattern",
+   "white tile",
+   "mould",
+   "interior decor"
+  ]
+ },
+ "/images/products/ceiling-tiles/ct-07.jpg": {
+  "looks_like": "A square white ceiling tile featuring a grid of sixteen concave, pillow-like indentations.",
+  "pattern": "grid of concave squares",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "ceiling tile",
+   "3D wall panel",
+   "concave design",
+   "square mould",
+   "interior decor",
+   "white tile",
+   "geometric pattern"
+  ]
+ },
+ "/images/products/ceiling-tiles/ct-08.jpg": {
+  "looks_like": "A square white ceiling tile featuring a raised, geometric star-based pattern with recessed sections.",
+  "pattern": "geometric star",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "ceiling tile",
+   "geometric pattern",
+   "star design",
+   "3D wall panel",
+   "white tile",
+   "decorative ceiling",
+   "ISI mould"
+  ]
+ },
+ "/images/products/ceiling-tiles/ct-09.jpg": {
+  "looks_like": "A square white ceiling tile featuring a grid of nine recessed arch shapes.",
+  "pattern": "arched grid",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "ceiling tile",
+   "arch design",
+   "3D wall panel",
+   "white square tile",
+   "decorative ceiling",
+   "mould",
+   "interior decor"
+  ]
+ },
+ "/images/products/ceiling-tiles/ct-10.jpg": {
+  "looks_like": "A square white ceiling tile featuring a grid of sixteen recessed circular indentations.",
+  "pattern": "grid of circles",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "ceiling tile",
+   "3D wall panel",
+   "geometric design",
+   "square mould",
+   "interior decor",
+   "white tile",
+   "recessed circle"
+  ]
+ },
+ "/images/products/ceiling-tiles/ct-11.jpg": {
+  "looks_like": "A square white ceiling tile featuring a repeating grid of recessed arch shapes.",
+  "pattern": "arched grid",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "ceiling tile",
+   "3D wall panel",
+   "arch design",
+   "white square tile",
+   "decorative panel",
+   "mould",
+   "interior decor"
+  ]
+ },
+ "/images/products/indoor-tiles/it-01.jpg": {
+  "looks_like": "A square white wall panel featuring a repeating grid pattern of alternating floral rosettes and ornate leaf motifs.",
+  "pattern": "floral grid",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "wall panel",
+   "decorative tile",
+   "floral design",
+   "ceiling tile",
+   "ornate square",
+   "3D wall art",
+   "moulding"
+  ]
+ },
+ "/images/products/indoor-tiles/it-02.jpg": {
+  "looks_like": "A square white tile featuring a raised, three-dimensional relief pattern of three large blooming flowers with surrounding leaves.",
+  "pattern": "floral relief",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "flower tile",
+   "3D wall panel",
+   "floral relief",
+   "decorative tile",
+   "wall decor",
+   "white tile",
+   "sculpted tile"
+  ]
+ },
+ "/images/products/indoor-tiles/it-03.jpg": {
+  "looks_like": "A square white tile featuring a large, embossed 3D rose flower design in the center.",
+  "pattern": "rose flower",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "rose tile",
+   "3D wall panel",
+   "floral tile",
+   "decorative wall tile",
+   "white rose mould",
+   "indoor wall decor",
+   "flower relief tile"
+  ]
+ },
+ "/images/products/indoor-tiles/it-04.jpg": {
+  "looks_like": "A square white tile featuring an elegant, raised 3D relief pattern of swirling floral and vine-like scrolls.",
+  "pattern": "floral scrolls",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "floral tile",
+   "scrollwork design",
+   "decorative wall tile",
+   "white relief tile",
+   "ornamental wall decor",
+   "indoor wall panel"
+  ]
+ },
+ "/images/products/indoor-tiles/it-05.jpg": {
+  "looks_like": "A square white tile featuring a raised 3D design of a central flower surrounded by concentric circular ripples and decorative swirls.",
+  "pattern": "floral and circular ripples",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall tile",
+   "floral wall panel",
+   "decorative tile",
+   "white wall decor",
+   "ripple pattern",
+   "indoor wall tile",
+   "flower relief"
+  ]
+ },
+ "/images/products/indoor-tiles/it-06.jpg": {
+  "looks_like": "A square white tile featuring an intricate, raised relief pattern of swirling leaves and floral vines.",
+  "pattern": "floral scrollwork",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "wall panel",
+   "decorative tile",
+   "floral relief",
+   "scrollwork design",
+   "3D wall art",
+   "plaster mould",
+   "interior decor"
+  ]
+ },
+ "/images/products/indoor-tiles/it-07.jpg": {
+  "looks_like": "A square white tile featuring an embossed, raised design of swirling vines, leaves, and blooming roses.",
+  "pattern": "floral vines",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "floral tile",
+   "rose design",
+   "embossed tile",
+   "decorative wall",
+   "wall mould",
+   "interior decor"
+  ]
+ },
+ "/images/products/indoor-tiles/it-08.jpg": {
+  "looks_like": "A square white tile featuring a raised lattice grid pattern with small floral rosettes at each intersection.",
+  "pattern": "lattice grid with rosettes",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "tile mould",
+   "wall panel",
+   "lattice design",
+   "floral rosette",
+   "decorative tile",
+   "indoor wall decor",
+   "geometric pattern"
+  ]
+ },
+ "/images/products/indoor-tiles/it-09.jpg": {
+  "looks_like": "A square white wall panel featuring an embossed pattern of swirling acanthus leaves and decorative vines.",
+  "pattern": "floral acanthus scrollwork",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "wall panel",
+   "decorative tile",
+   "acanthus leaf",
+   "floral relief",
+   "3D wall art",
+   "interior decor",
+   "plaster mould"
+  ]
+ },
+ "/images/products/indoor-tiles/it-10.jpg": {
+  "looks_like": "A square white tile featuring an elegant, raised relief pattern of swirling vines and acanthus-style leaves.",
+  "pattern": "floral scrollwork",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "wall panel",
+   "decorative tile",
+   "floral relief",
+   "scroll design",
+   "3D wall art",
+   "plaster mould",
+   "ornate tile"
+  ]
+ },
+ "/images/products/indoor-tiles/it-11.jpg": {
+  "looks_like": "A square white tile featuring a raised 3D relief design of large tropical monstera leaves.",
+  "pattern": "monstera leaves",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "monstera",
+   "leaf",
+   "3d wall panel",
+   "tropical",
+   "tile mould",
+   "decorative",
+   "botanical"
+  ]
+ },
+ "/images/products/indoor-tiles/it-12.jpg": {
+  "looks_like": "A square white tile featuring a raised, embossed pattern of overlapping tropical palm leaves.",
+  "pattern": "palm leaf",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "palm leaf design",
+   "decorative tile",
+   "wall decor",
+   "white tile",
+   "tropical pattern",
+   "embossed tile"
+  ]
+ },
+ "/images/products/indoor-tiles/it-13.jpg": {
+  "looks_like": "A square white tile featuring a tufted, button-down diamond pattern that mimics the appearance of upholstered leather.",
+  "pattern": "tufted diamond",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "tufted tile",
+   "diamond pattern",
+   "3D wall panel",
+   "button tuft",
+   "upholstery look",
+   "decorative tile",
+   "white wall panel"
+  ]
+ },
+ "/images/products/indoor-tiles/it-14.jpg": {
+  "looks_like": "A square white tile featuring a tufted, button-like pattern that resembles upholstered leather furniture.",
+  "pattern": "tufted button",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "tufted tile",
+   "button design",
+   "upholstery look",
+   "decorative wall tile",
+   "white wall panel",
+   "geometric tile"
+  ]
+ },
+ "/images/products/indoor-tiles/it-15.jpg": {
+  "looks_like": "A square white tile featuring a repeating pattern of curved, interconnected shapes with small circular accents at the intersections.",
+  "pattern": "interlocking curved shapes",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "tile mould",
+   "3D wall panel",
+   "decorative tile",
+   "indoor wall decor",
+   "geometric pattern",
+   "white tile",
+   "wall cladding"
+  ]
+ },
+ "/images/products/moulds/100 Dibbi Tile Mould.jpg": {
+  "looks_like": "A rectangular white plastic mould featuring a grid of small square indentations across its entire surface.",
+  "pattern": "grid",
+  "shape": "rectangular tile mould",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "tile mould",
+   "plastic mould",
+   "grid pattern",
+   "paver mould",
+   "ISI mould",
+   "100 dibbi mould"
+  ]
+ },
+ "/images/products/moulds/324 Dibbi Tile Mould.jpg": {
+  "looks_like": "A square, translucent white plastic mould featuring a uniform grid of small recessed squares.",
+  "pattern": "grid",
+  "shape": "square tile mould",
+  "colors": [
+   "white",
+   "translucent"
+  ],
+  "keywords": [
+   "tile mould",
+   "plastic mould",
+   "grid pattern",
+   "paver mould",
+   "construction mould",
+   "square mould"
+  ]
+ },
+ "/images/products/moulds/4 Square Paver Mould.jpg": {
+  "looks_like": "A square, translucent plastic mould divided into four equal smaller square compartments.",
+  "pattern": "grid",
+  "shape": "square tile mould",
+  "colors": [
+   "translucent white"
+  ],
+  "keywords": [
+   "paver mould",
+   "plastic mould",
+   "square grid",
+   "tile making",
+   "concrete mould",
+   "four square",
+   "construction tool"
+  ]
+ },
+ "/images/products/moulds/Capsule Tile Mould.jpg": {
+  "looks_like": "A square, translucent plastic mould featuring a repeating pattern of diagonal capsule-shaped indentations.",
+  "pattern": "diagonal capsule",
+  "shape": "square tile mould",
+  "colors": [
+   "translucent white"
+  ],
+  "keywords": [
+   "capsule tile mould",
+   "plastic paver mould",
+   "concrete tile mold",
+   "geometric pattern mould",
+   "ISI mould",
+   "construction mould",
+   "paving tile tool"
+  ]
+ },
+ "/images/products/moulds/Coin Tile Mould.jpg": {
+  "looks_like": "A square, translucent plastic mould featuring a grid of thirty-six circular indentations with a textured surface.",
+  "pattern": "grid of circles",
+  "shape": "square tile mould",
+  "colors": [
+   "translucent white",
+   "clear"
+  ],
+  "keywords": [
+   "coin tile mould",
+   "plastic paver mould",
+   "circular pattern mould",
+   "concrete tile casting",
+   "square grid mould",
+   "ISI mould",
+   "textured tile mould"
+  ]
+ },
+ "/images/products/moulds/Cosmic Paver Mould.jpg": {
+  "looks_like": "A translucent white plastic paver mould with a central diamond grid pattern and curved edges.",
+  "pattern": "diamond grid",
+  "shape": "curved paver mould",
+  "colors": [
+   "white",
+   "translucent"
+  ],
+  "keywords": [
+   "paver mould",
+   "plastic mould",
+   "concrete paving",
+   "diamond pattern",
+   "tile mould",
+   "construction tool",
+   "ISI mould"
+  ]
+ },
+ "/images/products/moulds/Diagonal Fan Tile Mould.jpg": {
+  "looks_like": "A square, semi-transparent plastic mould featuring a fan-shaped design in one corner and diagonal lines across the rest of the surface.",
+  "pattern": "fan and diagonal lines",
+  "shape": "square tile mould",
+  "colors": [
+   "clear",
+   "white"
+  ],
+  "keywords": [
+   "tile mould",
+   "paver mould",
+   "plastic mould",
+   "fan design",
+   "concrete casting",
+   "paving tool",
+   "ISI mould"
+  ]
+ },
+ "/images/products/moulds/Do Kona Tile Mould.jpg": {
+  "looks_like": "A square, translucent plastic mould featuring a geometric pattern of curved brick-like segments and dotted textured sections.",
+  "pattern": "curved brick and dots",
+  "shape": "square tile mould",
+  "colors": [
+   "translucent white",
+   "clear"
+  ],
+  "keywords": [
+   "tile mould",
+   "paver mould",
+   "plastic mould",
+   "concrete casting",
+   "geometric pattern",
+   "Do Kona mould",
+   "ISI mould"
+  ]
+ },
+ "/images/products/moulds/Double Brick Paver Mould.jpg": {
+  "looks_like": "A square, translucent plastic mould divided into two equal rectangular sections by a central partition.",
+  "pattern": "smooth surface",
+  "shape": "square mould",
+  "colors": [
+   "white",
+   "translucent"
+  ],
+  "keywords": [
+   "paver mould",
+   "plastic mould",
+   "double brick",
+   "concrete casting",
+   "tile making",
+   "construction tool",
+   "ISI mould"
+  ]
+ },
+ "/images/products/moulds/Ek Kona Tile Mould.jpg": {
+  "looks_like": "A square, translucent plastic mould featuring a grid pattern overlaid with concentric circular arcs.",
+  "pattern": "grid and circular arcs",
+  "shape": "square tile mould",
+  "colors": [
+   "translucent white"
+  ],
+  "keywords": [
+   "tile mould",
+   "paver mould",
+   "plastic mould",
+   "concrete casting",
+   "geometric pattern",
+   "ISI mould",
+   "construction tool"
+  ]
+ },
+ "/images/products/moulds/Flower Paver Mould.jpg": {
+  "looks_like": "A white plastic mould with a decorative, symmetrical floral-inspired geometric shape.",
+  "pattern": "floral geometric",
+  "shape": "flower paver mould",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "paver mould",
+   "flower design",
+   "plastic mould",
+   "concrete casting",
+   "geometric tile",
+   "ISI mould"
+  ]
+ },
+ "/images/products/moulds/I Shape Paver Mould.jpg": {
+  "looks_like": "A translucent, I-shaped plastic mould with a textured diamond pattern on the bottom surface.",
+  "pattern": "diamond plate",
+  "shape": "I-shaped paver",
+  "colors": [
+   "clear",
+   "white"
+  ],
+  "keywords": [
+   "paver mould",
+   "I-shape",
+   "plastic mold",
+   "concrete casting",
+   "diamond texture",
+   "paving stone",
+   "ISI mould"
+  ]
+ },
+ "/images/products/moulds/Leaf Coin Tile Mould.jpg": {
+  "looks_like": "A square, translucent plastic mould featuring a large leaf design in one corner and a grid of small circular indentations.",
+  "pattern": "leaf and circles",
+  "shape": "square tile mould",
+  "colors": [
+   "translucent white"
+  ],
+  "keywords": [
+   "tile mould",
+   "paver mould",
+   "leaf design",
+   "plastic mould",
+   "concrete casting",
+   "paving stone",
+   "ISI mould"
+  ]
+ },
+ "/images/products/moulds/Medallion Tile Mould.jpg": {
+  "looks_like": "A square, translucent plastic mould featuring a central circular medallion with intricate floral scrollwork and corner grid patterns.",
+  "pattern": "floral medallion with grid corners",
+  "shape": "square tile mould",
+  "colors": [
+   "translucent white",
+   "clear"
+  ],
+  "keywords": [
+   "tile mould",
+   "medallion design",
+   "plastic paver mould",
+   "flooring mould",
+   "decorative tile",
+   "concrete casting",
+   "ISI mould"
+  ]
+ },
+ "/images/products/moulds/Milano Paver Mould.jpg": {
+  "looks_like": "A white, three-pronged plastic mould with a textured surface featuring small, scattered dash-like patterns.",
+  "pattern": "scattered dashes",
+  "shape": "three-pronged star",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "paver mould",
+   "plastic mould",
+   "milano paver",
+   "concrete mould",
+   "three-pronged",
+   "tile mould"
+  ]
+ },
+ "/images/products/moulds/Mushroom Tile Mould.jpg": {
+  "looks_like": "A square, translucent plastic mould featuring a repeating pattern of irregular, rounded pebble-like cutouts.",
+  "pattern": "pebble stone",
+  "shape": "square tile mould",
+  "colors": [
+   "translucent white"
+  ],
+  "keywords": [
+   "mushroom tile mould",
+   "paver mould",
+   "plastic casting tray",
+   "pebble design",
+   "concrete paving mould",
+   "ISI mould",
+   "stone pattern"
+  ]
+ },
+ "/images/products/moulds/Patang Tile Mould.jpg": {
+  "looks_like": "A square, semi-transparent plastic mould featuring a geometric design of intersecting lines and nested squares.",
+  "pattern": "geometric lines and squares",
+  "shape": "square tile mould",
+  "colors": [
+   "white",
+   "translucent"
+  ],
+  "keywords": [
+   "tile mould",
+   "paver mould",
+   "geometric pattern",
+   "plastic mould",
+   "Patang design",
+   "construction mould",
+   "square mould"
+  ]
+ },
+ "/images/products/moulds/Phool Patti Tile Mould.jpg": {
+  "looks_like": "A square plastic tile mould featuring a split design with a floral pattern on one side and a grid of circular indentations on the other.",
+  "pattern": "floral and polka dot",
+  "shape": "square tile mould",
+  "colors": [
+   "translucent white"
+  ],
+  "keywords": [
+   "tile mould",
+   "phool patti",
+   "plastic mould",
+   "paver mould",
+   "concrete casting",
+   "decorative tile",
+   "ISI mould"
+  ]
+ },
+ "/images/products/moulds/Puzzle Paver Mould.jpg": {
+  "looks_like": "A translucent white plastic puzzle-shaped mould with a subtle fish-scale texture on the base.",
+  "pattern": "fish scale",
+  "shape": "puzzle piece",
+  "colors": [
+   "white",
+   "translucent"
+  ],
+  "keywords": [
+   "puzzle paver mould",
+   "plastic mould",
+   "concrete paving",
+   "interlocking tile",
+   "paver design",
+   "construction mould",
+   "ISI mould"
+  ]
+ },
+ "/images/products/moulds/V Shape Paver Mould.jpg": {
+  "looks_like": "A white plastic V-shaped or chevron-shaped paver mould held in a person's hand.",
+  "pattern": "chevron",
+  "shape": "V-shaped paver mould",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "paver mould",
+   "V shape mould",
+   "chevron tile mould",
+   "plastic mould",
+   "concrete paver",
+   "paving stone mould"
+  ]
+ },
+ "/images/products/moulds/Zigzag Paver Mould.jpg": {
+  "looks_like": "A white plastic zigzag-shaped paver mould placed on top of a finished paved surface.",
+  "pattern": "zigzag",
+  "shape": "zigzag paver mould",
+  "colors": [
+   "white",
+   "grey",
+   "red",
+   "yellow"
+  ],
+  "keywords": [
+   "zigzag mould",
+   "paver mould",
+   "concrete paver",
+   "plastic mould",
+   "paving block",
+   "construction mould"
+  ]
+ },
+ "/images/products/outdoor-tiles/ot-01.jpg": {
+  "looks_like": "A square white tile featuring a raised, irregular pattern that mimics the appearance of cracked or broken stone fragments.",
+  "pattern": "cracked stone",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "outdoor tile",
+   "stone pattern",
+   "paver mould",
+   "cracked design",
+   "concrete tile",
+   "decorative paving",
+   "ISI mould"
+  ]
+ },
+ "/images/products/outdoor-tiles/ot-02.jpg": {
+  "looks_like": "A square white tile featuring a raised, textured brick pattern with a matte finish.",
+  "pattern": "brick",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "brick tile",
+   "outdoor tile",
+   "white wall panel",
+   "textured tile",
+   "matte finish",
+   "paver mould",
+   "wall cladding"
+  ]
+ },
+ "/images/products/outdoor-tiles/ot-03.jpg": {
+  "looks_like": "A bright red square outdoor tile featuring a raised, textured pattern of irregular, pebble-like shapes.",
+  "pattern": "pebble stone",
+  "shape": "square tile",
+  "colors": [
+   "red"
+  ],
+  "keywords": [
+   "outdoor tile",
+   "paver",
+   "pebble design",
+   "red tile",
+   "stone pattern",
+   "floor tile",
+   "textured paver"
+  ]
+ },
+ "/images/products/outdoor-tiles/ot-04.jpg": {
+  "looks_like": "Four interlocking wavy-edged square pavers in black, yellow, red, and grey, each featuring a textured surface with small dash-like markings.",
+  "pattern": "wavy edges with dash texture",
+  "shape": "square paver",
+  "colors": [
+   "black",
+   "yellow",
+   "red",
+   "grey"
+  ],
+  "keywords": [
+   "outdoor paver",
+   "interlocking tile",
+   "wavy edge paver",
+   "garden flooring",
+   "concrete paver",
+   "textured tile",
+   "driveway stone"
+  ]
+ },
+ "/images/products/outdoor-tiles/ot-05.jpg": {
+  "looks_like": "A square white tile featuring a textured surface with various smooth, recessed pebble-like or organic-shaped indentations.",
+  "pattern": "organic pebble shapes",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "outdoor tile",
+   "pebble pattern",
+   "3D wall panel",
+   "white tile",
+   "organic design",
+   "paver mould",
+   "decorative tile"
+  ]
+ },
+ "/images/products/outdoor-tiles/ot-06.jpg": {
+  "looks_like": "A square white tile with a 3D surface featuring smooth, rounded, pebble-like protrusions of varying sizes.",
+  "pattern": "pebble-like organic shapes",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D tile",
+   "pebble design",
+   "outdoor paver",
+   "white tile",
+   "wall panel",
+   "modern texture",
+   "geometric relief"
+  ]
+ },
+ "/images/products/outdoor-tiles/ot-07.jpg": {
+  "looks_like": "A square white tile featuring a repeating 3D geometric pattern of curved, petal-like indentations and raised circular centers.",
+  "pattern": "curved petal grid",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric tile",
+   "white decorative tile",
+   "modern wall decor",
+   "outdoor tile mould",
+   "textured wall panel",
+   "architectural tile"
+  ]
+ },
+ "/images/products/outdoor-tiles/ot-08.jpg": {
+  "looks_like": "A square white tile featuring a repeating geometric pattern of raised, interlocking I-shaped blocks.",
+  "pattern": "interlocking I-shape",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "outdoor tile",
+   "geometric pattern",
+   "white paver",
+   "interlocking design",
+   "concrete mould",
+   "wall panel",
+   "ISI tile"
+  ]
+ },
+ "/images/products/outdoor-tiles/ot-09.jpg": {
+  "looks_like": "A square white tile featuring several raised, smooth circular shapes of varying sizes across its surface.",
+  "pattern": "random circles",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "tile",
+   "paver",
+   "3D wall panel",
+   "circular design",
+   "white tile",
+   "outdoor tile",
+   "geometric pattern"
+  ]
+ },
+ "/images/products/parking-tiles/pt-01.jpg": {
+  "looks_like": "A square white tile featuring a repeating geometric pattern of raised, petal-like shapes arranged in a grid.",
+  "pattern": "geometric petal grid",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "parking tile",
+   "geometric wall panel",
+   "3D tile design",
+   "white decorative tile",
+   "petal pattern",
+   "ISI tile mould",
+   "concrete paver"
+  ]
+ },
+ "/images/products/parking-tiles/pt-02.jpg": {
+  "looks_like": "A square white tile featuring a raised geometric pattern of four diamond-shaped pyramids separated by intersecting diagonal lines.",
+  "pattern": "diamond pyramid",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "parking tile",
+   "diamond pattern",
+   "3D wall panel",
+   "geometric tile",
+   "pyramid design",
+   "white paver",
+   "tile mould"
+  ]
+ },
+ "/images/products/parking-tiles/pt-03.jpg": {
+  "looks_like": "A square white tile featuring a repeating 3D geometric pattern of raised star-like points and triangular facets.",
+  "pattern": "geometric star",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "parking tile",
+   "3D wall panel",
+   "geometric tile",
+   "star pattern",
+   "white paver",
+   "decorative tile",
+   "concrete mould"
+  ]
+ },
+ "/images/products/parking-tiles/pt-04.jpg": {
+  "looks_like": "A dark grey square tile featuring a textured surface with multiple rectangular segments and wavy carved lines.",
+  "pattern": "geometric blocks with wavy lines",
+  "shape": "square tile",
+  "colors": [
+   "dark grey",
+   "charcoal"
+  ],
+  "keywords": [
+   "parking tile",
+   "paver mould",
+   "stone texture",
+   "geometric pattern",
+   "concrete tile",
+   "outdoor flooring",
+   "ISI mould"
+  ]
+ },
+ "/images/products/parking-tiles/pt-05.jpg": {
+  "looks_like": "A thick, interlocking zig-zag shaped paver block with a textured red top surface and a solid grey base.",
+  "pattern": "random short dashes",
+  "shape": "I-shaped paver",
+  "colors": [
+   "red",
+   "grey"
+  ],
+  "keywords": [
+   "paver block",
+   "interlocking tile",
+   "parking tile",
+   "zig-zag paver",
+   "concrete brick",
+   "driveway stone",
+   "ISI mould"
+  ]
+ },
+ "/images/products/parking-tiles/pt-06.jpg": {
+  "looks_like": "A thick, red, zig-zag shaped paver block with a textured surface featuring small, scattered, curved indentations.",
+  "pattern": "textured dash",
+  "shape": "zig-zag paver",
+  "colors": [
+   "red"
+  ],
+  "keywords": [
+   "paver block",
+   "zig-zag tile",
+   "parking paver",
+   "red concrete block",
+   "textured paver",
+   "interlocking brick",
+   "ISI mould"
+  ]
+ },
+ "/images/products/parking-tiles/pt-07.jpg": {
+  "looks_like": "Three interlocking I-shaped pavers with a textured surface featuring small, scattered dash-like patterns.",
+  "pattern": "scattered dashes",
+  "shape": "I-shaped paver",
+  "colors": [
+   "red",
+   "grey"
+  ],
+  "keywords": [
+   "paver",
+   "parking tile",
+   "interlocking",
+   "I-shaped",
+   "concrete",
+   "paving",
+   "outdoor flooring"
+  ]
+ },
+ "/images/products/parking-tiles/pt-08.jpg": {
+  "looks_like": "Two interlocking zig-zag shaped pavers with a textured herringbone pattern on the surface, one in light grey and one in terracotta red.",
+  "pattern": "herringbone texture",
+  "shape": "zig-zag paver",
+  "colors": [
+   "grey",
+   "terracotta"
+  ],
+  "keywords": [
+   "paver",
+   "interlocking",
+   "parking tile",
+   "zig-zag",
+   "herringbone",
+   "concrete",
+   "paving"
+  ]
+ },
+ "/images/products/parking-tiles/pt-09.jpg": {
+  "looks_like": "Two off-white, I-shaped concrete pavers featuring a repeating textured pattern of small, raised dashes across their top surfaces.",
+  "pattern": "dashes",
+  "shape": "I-shaped paver",
+  "colors": [
+   "off-white",
+   "light grey"
+  ],
+  "keywords": [
+   "paver",
+   "parking tile",
+   "concrete block",
+   "I-shape",
+   "textured tile",
+   "paving stone",
+   "ISI"
+  ]
+ },
+ "/images/products/parking-tiles/pt-10.jpg": {
+  "looks_like": "A square white tile featuring a raised, repeating hexagonal pattern with beveled edges.",
+  "pattern": "hexagon",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "parking tile",
+   "hexagon pattern",
+   "white tile",
+   "geometric design",
+   "paver mould",
+   "3D wall panel",
+   "concrete tile"
+  ]
+ },
+ "/images/products/parking-tiles/pt-11.jpg": {
+  "looks_like": "A white, three-dimensional tile featuring a cluster of raised, geometric hexagonal shapes with beveled edges.",
+  "pattern": "honeycomb",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "parking tile",
+   "hexagonal pattern",
+   "3D wall panel",
+   "geometric tile",
+   "concrete mould",
+   "white paver",
+   "honeycomb design"
+  ]
+ },
+ "/images/products/parking-tiles/pt-12.jpg": {
+  "looks_like": "A white plastic mould featuring a cluster of interconnected hexagonal shapes with varying depths and geometric facets.",
+  "pattern": "hexagon cluster",
+  "shape": "hexagonal tile mould",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "hexagon mould",
+   "parking tile mould",
+   "geometric wall panel",
+   "plastic tile mold",
+   "ISI mould",
+   "3D tile design",
+   "concrete paver mold"
+  ]
+ },
+ "/images/products/sandstone-tiles/st-01.jpg": {
+  "looks_like": "A square white tile with a rough, uneven surface texture that mimics natural stone or crinkled paper.",
+  "pattern": "natural stone texture",
+  "shape": "square tile",
+  "colors": [
+   "white",
+   "light grey"
+  ],
+  "keywords": [
+   "sandstone tile",
+   "wall panel",
+   "textured tile",
+   "stone effect",
+   "white square tile",
+   "decorative wall",
+   "mould design"
+  ]
+ },
+ "/images/products/sandstone-tiles/st-02.jpg": {
+  "looks_like": "A square white tile featuring a textured, rugged surface that mimics the appearance of natural mountain rock formations.",
+  "pattern": "mountain rock texture",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "sandstone tile",
+   "rock texture",
+   "wall panel",
+   "mountain design",
+   "decorative tile",
+   "ISI mould",
+   "3D wall tile"
+  ]
+ },
+ "/images/products/sandstone-tiles/st-03.jpg": {
+  "looks_like": "A square white wall panel featuring a geometric, faceted 3D design with sharp triangular and polygonal shapes.",
+  "pattern": "geometric faceted",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric tile",
+   "faceted design",
+   "white wall decor",
+   "modern wall art",
+   "triangular pattern",
+   "decorative tile"
+  ]
+ },
+ "/images/products/sandstone-tiles/st-04.jpg": {
+  "looks_like": "A square white tile featuring a complex, three-dimensional geometric surface with sharp, angular facets and varying depths.",
+  "pattern": "geometric facets",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric tile",
+   "sandstone design",
+   "wall decor",
+   "angular pattern",
+   "modern tile",
+   "ISI mould"
+  ]
+ },
+ "/images/products/sandstone-tiles/st-05.jpg": {
+  "looks_like": "A square white wall panel featuring a sharp, geometric 3D design with raised triangular facets.",
+  "pattern": "geometric triangles",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric tile",
+   "triangular pattern",
+   "white wall decor",
+   "modern wall art",
+   "sandstone design",
+   "architectural panel"
+  ]
+ },
+ "/images/products/sandstone-tiles/st-06.jpg": {
+  "looks_like": "A white, three-dimensional tile featuring sharp, angular, geometric facets that create a modern, crystalline appearance.",
+  "pattern": "geometric facets",
+  "shape": "irregular polygon tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric tile",
+   "crystalline design",
+   "modern wall decor",
+   "angular texture",
+   "white panel",
+   "architectural mould"
+  ]
+ },
+ "/images/products/sandstone-tiles/st-07.jpg": {
+  "looks_like": "A square white tile featuring a smooth, flowing, three-dimensional abstract surface that resembles soft, undulating fabric or dunes.",
+  "pattern": "abstract flowing waves",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "sandstone tile",
+   "abstract wave design",
+   "decorative wall tile",
+   "white relief panel",
+   "modern wall decor",
+   "sculptural tile"
+  ]
+ },
+ "/images/products/tile-machines/Concrete Mixer Machine.jpeg": {
+  "looks_like": "A bright yellow industrial concrete mixer machine with a large rotating drum and a black logo on the side.",
+  "pattern": "smooth metal surface",
+  "shape": "large cylindrical drum on a metal frame",
+  "colors": [
+   "yellow",
+   "black"
+  ],
+  "keywords": [
+   "concrete mixer",
+   "construction machinery",
+   "industrial mixer",
+   "cement mixer",
+   "yellow machine",
+   "tile machine",
+   "construction equipment"
+  ]
+ },
+ "/images/products/tile-machines/Egg Laying Block Machine.jpg": {
+  "looks_like": "A teal industrial machine on wheels used for making concrete blocks, featuring a control box and a metal frame structure.",
+  "pattern": "none",
+  "shape": "machine",
+  "colors": [
+   "teal",
+   "white",
+   "red"
+  ],
+  "keywords": [
+   "block machine",
+   "egg laying machine",
+   "concrete brick maker",
+   "construction machinery",
+   "industrial equipment",
+   "paver machine"
+  ]
+ },
+ "/images/products/tile-machines/Fully Automatic Block Machine.jpg": {
+  "looks_like": "A large industrial machine with a white and blue frame, featuring a conveyor belt producing rectangular concrete blocks.",
+  "pattern": "none",
+  "shape": "machine",
+  "colors": [
+   "white",
+   "blue",
+   "grey"
+  ],
+  "keywords": [
+   "block machine",
+   "brick making machine",
+   "industrial equipment",
+   "concrete block press",
+   "manufacturing machinery",
+   "paver machine"
+  ]
+ },
+ "/images/products/tile-machines/Pan Mixer Machine.jpg": {
+  "looks_like": "A heavy-duty industrial pan mixer machine featuring a large yellow circular mixing drum mounted on a sturdy black metal base.",
+  "pattern": "solid color",
+  "shape": "machine",
+  "colors": [
+   "yellow",
+   "black"
+  ],
+  "keywords": [
+   "pan mixer",
+   "concrete mixer",
+   "industrial machine",
+   "construction equipment",
+   "tile machine",
+   "mixing drum",
+   "metal mixer"
+  ]
+ },
+ "/images/products/tile-machines/Vibration Table Machine.jpg": {
+  "looks_like": "A large industrial vibration table featuring a long olive-green metal frame topped with two prominent, cylindrical yellow weights.",
+  "pattern": "perforated grid",
+  "shape": "rectangular machine",
+  "colors": [
+   "olive green",
+   "yellow"
+  ],
+  "keywords": [
+   "vibration table",
+   "tile machine",
+   "industrial equipment",
+   "paver manufacturing",
+   "construction machinery",
+   "vibrating platform"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-01.jpg": {
+  "looks_like": "A square white wall panel featuring a repeating pattern of overlapping semi-circular scales.",
+  "pattern": "fish scale",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "fish scale pattern",
+   "decorative tile",
+   "wall cladding",
+   "white panel",
+   "geometric design",
+   "interior decor"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-02.jpg": {
+  "looks_like": "A square white wall panel featuring a raised, modern geometric design of parallel lines that curve into semi-circular arches.",
+  "pattern": "curved parallel lines",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric wall decor",
+   "modern wall tile",
+   "arched line design",
+   "white decorative panel",
+   "wall cladding",
+   "interior wall art"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-03.jpg": {
+  "looks_like": "A square white wall panel featuring a geometric design of raised rectangular blocks with angled edges.",
+  "pattern": "geometric blocks",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric tile",
+   "white wall decor",
+   "modern wall design",
+   "raised block pattern",
+   "interior wall cladding",
+   "square panel"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-04.jpg": {
+  "looks_like": "A square white wall panel featuring a raised, symmetrical quatrefoil-inspired geometric pattern.",
+  "pattern": "quatrefoil geometric",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "quatrefoil design",
+   "geometric wall tile",
+   "decorative panel",
+   "white wall decor",
+   "wall mould",
+   "interior cladding"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-05.jpg": {
+  "looks_like": "A square white 3D wall panel featuring four symmetrical geometric sections with recessed square centers and curved leaf-like edges.",
+  "pattern": "geometric floral",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric wall decor",
+   "white tile",
+   "interior wall design",
+   "modern wall art",
+   "decorative panel",
+   "wall cladding"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-06.jpg": {
+  "looks_like": "A square white wall panel featuring four symmetrical, leaf-shaped concave indentations that meet in the center.",
+  "pattern": "four-leaf clover",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "leaf design",
+   "decorative tile",
+   "wall decor",
+   "white panel",
+   "geometric wall art",
+   "interior cladding"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-07.jpg": {
+  "looks_like": "A square white wall panel featuring a modern, abstract design with intersecting raised bars and rounded geometric cutouts.",
+  "pattern": "abstract geometric",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric design",
+   "modern wall decor",
+   "wall tile mould",
+   "abstract pattern",
+   "interior wall cladding",
+   "decorative panel"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-08.jpg": {
+  "looks_like": "A square white 3D wall panel featuring a repeating pattern of recessed circles with curved cross-like shapes inside.",
+  "pattern": "circles with curved crosses",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "wall decor",
+   "geometric tile",
+   "white panel",
+   "interior design",
+   "wall mould",
+   "modern wall art"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-09.jpg": {
+  "looks_like": "A square white wall panel featuring a repeating symmetrical pattern of curved, petal-like shapes.",
+  "pattern": "petal flower",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "decorative tile",
+   "wall decor",
+   "petal pattern",
+   "geometric design",
+   "white panel",
+   "interior wall"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-10.jpg": {
+  "looks_like": "A square white wall panel featuring smooth, vertical, wave-like curves that create a flowing, three-dimensional effect.",
+  "pattern": "vertical wavy curves",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "wave design",
+   "wall decor",
+   "interior cladding",
+   "white panel",
+   "modern wall art",
+   "decorative tile"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-11.jpg": {
+  "looks_like": "A square white wall panel featuring a central diamond shape surrounded by curved, radiating lines that create a three-dimensional effect.",
+  "pattern": "curved radiating diamond",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "decorative tile",
+   "geometric wall art",
+   "white panel",
+   "interior decor",
+   "wall cladding",
+   "modern design"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-12.jpg": {
+  "looks_like": "A square white wall panel featuring a central four-pointed star design with smooth, concave curves extending toward the corners.",
+  "pattern": "four-pointed star",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "star design",
+   "decorative tile",
+   "wall decor",
+   "geometric panel",
+   "white wall tile",
+   "interior cladding"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-13.jpg": {
+  "looks_like": "A square white wall panel featuring a geometric design of nested rectangular and square layers creating a stepped, three-dimensional effect.",
+  "pattern": "nested rectangles",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric wall decor",
+   "white wall tile",
+   "modern wall art",
+   "stepped rectangle design",
+   "interior wall cladding",
+   "decorative panel"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-14.jpg": {
+  "looks_like": "A square white wall panel featuring a repeating geometric pattern of raised circular and fan-like segments.",
+  "pattern": "geometric circular fan",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric tile",
+   "wall decor",
+   "modern panel",
+   "white wall art",
+   "interior design",
+   "mould design"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-15.jpg": {
+  "looks_like": "A square wall panel featuring a geometric 3D design with sharp, raised triangular facets that create a star-like pattern.",
+  "pattern": "geometric triangles",
+  "shape": "square tile",
+  "colors": [
+   "white",
+   "light grey"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric tile",
+   "triangular design",
+   "wall decor",
+   "modern panel",
+   "interior cladding",
+   "ISI mould"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-16.jpg": {
+  "looks_like": "A square white wall panel featuring four deep, concave circular indentations that create a geometric, modern aesthetic.",
+  "pattern": "concave circles",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric tile",
+   "white wall decor",
+   "modern wall design",
+   "concave circle pattern",
+   "interior wall cladding",
+   "square panel"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-17.jpg": {
+  "looks_like": "A square white panel featuring smooth, diagonal, wave-like ridges that create a flowing, organic texture.",
+  "pattern": "diagonal wavy lines",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "diagonal waves",
+   "white tile",
+   "wall decor",
+   "modern texture",
+   "interior design",
+   "wall cladding"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-18.jpg": {
+  "looks_like": "A square white wall panel featuring four recessed rounded squares with alternating raised domes and circular indentations.",
+  "pattern": "geometric rounded squares",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "wall decor",
+   "geometric design",
+   "interior cladding",
+   "modern wall tile",
+   "decorative panel",
+   "wall mould"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-19.jpg": {
+  "looks_like": "A square white wall panel featuring a sharp, geometric starburst pattern with raised triangular facets.",
+  "pattern": "geometric starburst",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric tile",
+   "starburst design",
+   "white wall decor",
+   "modern wall art",
+   "triangular facets",
+   "interior cladding"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-20.jpg": {
+  "looks_like": "A square white wall panel featuring a repeating pattern of raised, smooth, rounded petal or teardrop shapes.",
+  "pattern": "interlocking petal shapes",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "decorative tile",
+   "petal design",
+   "white wall decor",
+   "modern interior",
+   "wall cladding",
+   "geometric relief"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-21.jpg": {
+  "looks_like": "A square white panel featuring a series of vertical, rounded ridges that create a consistent wave-like texture across the entire surface.",
+  "pattern": "vertical waves",
+  "shape": "square panel",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "vertical ridges",
+   "wave design",
+   "wall decor",
+   "white panel",
+   "interior wall cladding",
+   "textured surface"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-22.jpg": {
+  "looks_like": "A square white wall panel featuring a geometric, faceted surface with irregular polygon shapes that create a 3D effect.",
+  "pattern": "irregular polygons",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric tile",
+   "faceted design",
+   "wall decor",
+   "modern interior",
+   "white panel",
+   "wall mould"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-23.jpg": {
+  "looks_like": "A square white wall panel featuring a geometric pattern of raised horizontal lines that angle toward the center.",
+  "pattern": "geometric angled lines",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric design",
+   "wall decor",
+   "white tile",
+   "modern wall art",
+   "interior panel",
+   "raised pattern"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-24.jpg": {
+  "looks_like": "A square white wall panel featuring a geometric pattern of raised, sharp-edged triangular pyramids arranged in a four-quadrant grid.",
+  "pattern": "geometric triangular pyramid",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric tile",
+   "pyramid design",
+   "wall decor",
+   "white panel",
+   "modern wall art",
+   "mould"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-25.jpg": {
+  "looks_like": "A rectangular white wall panel featuring horizontal recessed grooves and smooth vertical borders on both sides.",
+  "pattern": "horizontal slats",
+  "shape": "rectangular panel",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "slatted design",
+   "white panel",
+   "wall decor",
+   "horizontal grooves",
+   "interior cladding",
+   "wall mould"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-26.jpg": {
+  "looks_like": "A square wall panel featuring a geometric design with sharp, raised triangular facets that create a 3D effect.",
+  "pattern": "geometric triangles",
+  "shape": "square tile",
+  "colors": [
+   "grey",
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric tile",
+   "triangular design",
+   "wall decor",
+   "modern panel",
+   "concrete texture",
+   "architectural moulding"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-27.jpg": {
+  "looks_like": "A square white wall panel featuring a geometric design of vertical and horizontal raised ridges that create a modern, textured surface.",
+  "pattern": "geometric ridges",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric wall decor",
+   "white textured tile",
+   "modern wall cladding",
+   "interior design panel",
+   "wall mould",
+   "architectural panel"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-28.jpg": {
+  "looks_like": "A white square wall panel featuring a grid of recessed arch shapes of varying sizes.",
+  "pattern": "arched windows",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "arch design",
+   "wall decor",
+   "mould",
+   "interior design",
+   "geometric pattern",
+   "white panel"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-29.jpg": {
+  "looks_like": "A square white wall panel featuring a geometric, star-like pattern with sharp, raised triangular facets.",
+  "pattern": "geometric star",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric tile",
+   "star pattern",
+   "wall decor",
+   "modern panel",
+   "white tile",
+   "mould"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-30.jpg": {
+  "looks_like": "A square wall panel featuring a geometric, three-dimensional star-like pattern with raised triangular facets.",
+  "pattern": "geometric star",
+  "shape": "square tile",
+  "colors": [
+   "white",
+   "light grey"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric tile",
+   "star pattern",
+   "wall decor",
+   "mould",
+   "interior design",
+   "modern panel"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-31.jpg": {
+  "looks_like": "A square white wall panel featuring smooth, flowing vertical wave patterns that create a 3D effect.",
+  "pattern": "vertical wavy lines",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "wave design",
+   "decorative tile",
+   "wall decor",
+   "white panel",
+   "interior cladding",
+   "modern texture"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-32.jpg": {
+  "looks_like": "A square white wall panel featuring a grid of twelve vertical recessed pill-shaped indentations.",
+  "pattern": "vertical pill shapes",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "pill shape",
+   "recessed design",
+   "white tile",
+   "wall decor",
+   "geometric panel",
+   "mould"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-33.jpg": {
+  "looks_like": "A square white wall panel featuring five horizontal raised bars that taper and curve towards the center.",
+  "pattern": "horizontal tapered bars",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "wall decor",
+   "tapered bar design",
+   "white panel",
+   "interior wall cladding",
+   "modern wall art",
+   "geometric wall tile"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-34.jpg": {
+  "looks_like": "A square white wall panel featuring a repeating geometric pattern of intersecting diagonal lines and recessed leaf-like shapes.",
+  "pattern": "intersecting diagonal lattice",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric design",
+   "white wall tile",
+   "lattice pattern",
+   "decorative panel",
+   "interior wall decor",
+   "wall mould"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-35.jpg": {
+  "looks_like": "A white square panel featuring eight recessed rectangular sections with rounded corners arranged in a grid.",
+  "pattern": "grid of rectangles",
+  "shape": "square panel",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "mould",
+   "rectangular design",
+   "wall decor",
+   "white panel",
+   "geometric pattern",
+   "interior wall"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-36.jpg": {
+  "looks_like": "A square white wall panel featuring geometric sections of parallel ridges oriented in different directions.",
+  "pattern": "parallel ridges",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric tile",
+   "ridged design",
+   "wall decor",
+   "modern panel",
+   "white square tile",
+   "textured wall"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-37.jpg": {
+  "looks_like": "A square white wall panel featuring a raised, modern geometric design of interlocking rounded rectangles and lines.",
+  "pattern": "interlocking geometric shapes",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric design",
+   "interlocking shapes",
+   "modern wall decor",
+   "white tile",
+   "wall mould",
+   "interior design"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-38.jpg": {
+  "looks_like": "A square white wall panel featuring a grid of nine recessed geometric sections with angled, beveled edges.",
+  "pattern": "geometric grid",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric tile",
+   "wall decor",
+   "modern panel",
+   "square mould",
+   "interior design",
+   "wall cladding"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-39.jpg": {
+  "looks_like": "A square white wall panel featuring a symmetrical, four-petaled flower design with deep, curved indentations meeting at the center.",
+  "pattern": "four-petaled flower",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "flower design",
+   "square tile",
+   "decorative wall art",
+   "modern interior",
+   "white panel",
+   "geometric relief"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-40.jpg": {
+  "looks_like": "A square white wall panel featuring a repeating geometric pattern of four concave, petal-like shapes meeting at a central point.",
+  "pattern": "concave petal grid",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric tile",
+   "wall decor",
+   "interior design",
+   "white panel",
+   "petal pattern",
+   "wall cladding"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-41.jpg": {
+  "looks_like": "A square white wall panel featuring a geometric pattern of raised vertical and angled lines that create a chevron-like design.",
+  "pattern": "geometric chevron lines",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric wall decor",
+   "white tile",
+   "chevron pattern",
+   "modern wall art",
+   "interior design",
+   "wall cladding"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-42.jpg": {
+  "looks_like": "A square white wall panel featuring a geometric starburst pattern with sharp, raised triangular facets.",
+  "pattern": "geometric starburst",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric tile",
+   "starburst design",
+   "white wall decor",
+   "triangular facets",
+   "modern wall art",
+   "interior panel"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-43.jpg": {
+  "looks_like": "A square white wall panel featuring a grid of concave, pillow-like shapes with wavy, undulating edges.",
+  "pattern": "grid of concave squares",
+  "shape": "square wall panel",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "decorative tile",
+   "concave design",
+   "wavy edge",
+   "wall cladding",
+   "interior decor",
+   "geometric pattern"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-44.jpg": {
+  "looks_like": "A square white wall panel featuring four symmetrical, curved, petal-like indentations that meet at the center.",
+  "pattern": "four-petal flower",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "wall decor",
+   "interior design",
+   "petal pattern",
+   "square tile",
+   "wall cladding",
+   "decorative panel"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-45.jpg": {
+  "looks_like": "A square white wall panel featuring a central diamond grid pattern flanked by symmetrical curved lines.",
+  "pattern": "curved lines and diamonds",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "decorative tile",
+   "wall decor",
+   "geometric pattern",
+   "mould",
+   "interior design",
+   "wall cladding"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-46.jpg": {
+  "looks_like": "A square white wall panel featuring repeating vertical, curved, leaf-like shapes that create a flowing, three-dimensional texture.",
+  "pattern": "vertical curved leaves",
+  "shape": "square panel",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "wall decor",
+   "interior design",
+   "leaf pattern",
+   "modern wall art",
+   "white panel",
+   "wall cladding"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-47.jpg": {
+  "looks_like": "A square white wall panel featuring a symmetrical geometric design with four central petal-like shapes and sharp triangular corners.",
+  "pattern": "geometric floral",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3d wall panel",
+   "geometric tile",
+   "white wall decor",
+   "modern wall art",
+   "symmetrical design",
+   "interior cladding",
+   "decorative panel"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-48.jpg": {
+  "looks_like": "A square white wall panel featuring smooth, flowing 3D wave patterns across its surface.",
+  "pattern": "flowing waves",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "wave design",
+   "decorative tile",
+   "wall decor",
+   "modern panel",
+   "interior cladding",
+   "white wave"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-49.jpg": {
+  "looks_like": "A white square wall panel featuring a repeating pattern of vertical, leaf-like or petal-shaped ridges with deep curves.",
+  "pattern": "vertical leaf shapes",
+  "shape": "square wall panel",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "leaf pattern",
+   "decorative wall tile",
+   "white panel",
+   "interior wall decor",
+   "wave design",
+   "wall cladding"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-50.jpg": {
+  "looks_like": "A square white wall panel featuring smooth, flowing, organic wave-like ridges that create a sense of depth and movement.",
+  "pattern": "flowing waves",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "wave design",
+   "decorative tile",
+   "wall decor",
+   "modern interior",
+   "mould",
+   "wall art"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-51.jpg": {
+  "looks_like": "A square white wall panel featuring vertical fluted lines and three raised arch shapes of varying heights.",
+  "pattern": "fluted arches",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "arch design",
+   "fluted texture",
+   "decorative wall tile",
+   "white panel",
+   "interior wall decor",
+   "wall mould"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-52.jpg": {
+  "looks_like": "A square white wall panel featuring smooth, vertical, wave-like ridges that curve outward toward the center.",
+  "pattern": "vertical wavy lines",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "wall decor",
+   "wave design",
+   "white panel",
+   "interior wall art",
+   "modern wall tile",
+   "decorative panel"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-53.jpg": {
+  "looks_like": "A square white wall panel featuring a repeating pattern of horizontal, smooth, wave-like ridges.",
+  "pattern": "horizontal waves",
+  "shape": "square panel",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "wave design",
+   "decorative tile",
+   "wall decor",
+   "modern panel",
+   "interior cladding",
+   "white texture"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-54.jpg": {
+  "looks_like": "A square white wall panel featuring a central four-pointed star or petal design with curved edges.",
+  "pattern": "curved petal star",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "decorative tile",
+   "wall decor",
+   "geometric design",
+   "white panel",
+   "interior wall art",
+   "mould design"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-55.jpg": {
+  "looks_like": "A square white wall panel featuring a repeating horizontal chevron or arrow-like geometric pattern with sharp, raised ridges.",
+  "pattern": "chevron",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "chevron design",
+   "geometric tile",
+   "white wall decor",
+   "modern wall art",
+   "wall cladding",
+   "interior panel"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-56.jpg": {
+  "looks_like": "A square white wall panel featuring a raised, geometric diamond-like pattern with sharp, angular facets.",
+  "pattern": "geometric diamond",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric tile",
+   "diamond pattern",
+   "wall decor",
+   "modern interior",
+   "white panel",
+   "sculptural tile"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-57.jpg": {
+  "looks_like": "A square white wall panel featuring a geometric pattern of recessed oval shapes arranged in a star-like configuration.",
+  "pattern": "geometric star and oval",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric tile",
+   "white wall decor",
+   "star pattern",
+   "oval relief",
+   "modern wall art",
+   "interior design"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-58.jpg": {
+  "looks_like": "A square white wall panel featuring raised, rounded arch and pill-shaped geometric patterns.",
+  "pattern": "arched pill shapes",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric wall decor",
+   "arch design",
+   "white wall tile",
+   "modern wall art",
+   "interior panel",
+   "wall mould"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-59.jpg": {
+  "looks_like": "A square white wall panel featuring a geometric pattern of vertical stripes and alternating triangular shapes.",
+  "pattern": "geometric stripes and triangles",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric wall decor",
+   "white tile",
+   "modern wall design",
+   "striped pattern",
+   "interior wall cladding",
+   "decorative panel"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-60.jpg": {
+  "looks_like": "A square white wall panel featuring four vertical raised rectangular bars of equal width.",
+  "pattern": "vertical stripes",
+  "shape": "square panel",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "vertical stripes",
+   "wall decor",
+   "white panel",
+   "modern wall design",
+   "interior cladding"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-61.jpg": {
+  "looks_like": "A square white 3D wall panel featuring a geometric pattern of raised parallel lines oriented in different directions.",
+  "pattern": "geometric parallel lines",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric wall tile",
+   "modern wall decor",
+   "white panel",
+   "linear design",
+   "wall cladding",
+   "interior wall art"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-62.jpg": {
+  "looks_like": "A square white wall panel featuring smooth, flowing horizontal wave patterns that create a three-dimensional effect.",
+  "pattern": "horizontal wavy lines",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "wave design",
+   "decorative wall tile",
+   "interior wall decor",
+   "modern wall panel",
+   "white wave pattern",
+   "wall cladding"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-63.jpg": {
+  "looks_like": "A rectangular white wall panel featuring a geometric star-like pattern with sharp, raised triangular facets.",
+  "pattern": "geometric star",
+  "shape": "rectangular panel",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric design",
+   "star pattern",
+   "wall decor",
+   "interior cladding",
+   "white panel",
+   "modern wall art"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-64.jpg": {
+  "looks_like": "Two rectangular white panels featuring a recessed arch design divided by a cross pattern.",
+  "pattern": "arched cross",
+  "shape": "rectangular wall panel",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "arch design",
+   "wall decor",
+   "interior cladding",
+   "white panel",
+   "geometric wall art"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-65.jpg": {
+  "looks_like": "A square white wall panel featuring a repeating embossed pattern of overlapping arched scales.",
+  "pattern": "overlapping arches",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "arch pattern",
+   "scalloped design",
+   "decorative tile",
+   "wall decor",
+   "white panel",
+   "geometric texture"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-66.jpg": {
+  "looks_like": "A square white wall panel featuring a repeating geometric pattern of horizontal raised ridges that create a subtle 3D effect.",
+  "pattern": "horizontal ridges",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric wall decor",
+   "white textured tile",
+   "modern wall design",
+   "interior wall cladding",
+   "WP-66 design",
+   "decorative panel"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-67.jpg": {
+  "looks_like": "A square white wall panel featuring a repeating pattern of diagonal ridges that create a 3D effect.",
+  "pattern": "diagonal ridges",
+  "shape": "square tile",
+  "colors": [
+   "white",
+   "off-white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "diagonal pattern",
+   "wall decor",
+   "geometric tile",
+   "white panel",
+   "interior design",
+   "wall cladding"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-68.jpg": {
+  "looks_like": "A square white wall panel featuring a geometric sunburst or star-like pattern with sharp, radiating ridges.",
+  "pattern": "sunburst star",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric tile",
+   "star pattern",
+   "sunburst design",
+   "wall decor",
+   "modern panel",
+   "white square tile"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-69.jpg": {
+  "looks_like": "A square white 3D wall panel featuring a complex design of sweeping curves and sharp geometric triangular facets.",
+  "pattern": "abstract geometric curves",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric wall decor",
+   "white tile",
+   "modern wall art",
+   "abstract panel",
+   "interior design",
+   "wall cladding"
+  ]
+ },
+ "/images/products/3D-wall-panels/wp-70.jpg": {
+  "looks_like": "A square white wall panel featuring a geometric, star-like pattern with raised triangular facets.",
+  "pattern": "geometric star",
+  "shape": "square tile",
+  "colors": [
+   "white"
+  ],
+  "keywords": [
+   "3D wall panel",
+   "geometric tile",
+   "star pattern",
+   "white wall decor",
+   "triangular facets",
+   "modern wall art",
+   "interior design"
+  ]
+ },
+ "/images/products/construction-chemicals/asian paints drum.jpeg": {
+  "looks_like": "A large blue plastic industrial drum with a white label and the Asian Paints SmartCare logo printed on the side.",
+  "pattern": "solid blue surface",
+  "shape": "cylindrical drum",
+  "colors": [
+   "blue",
+   "white"
+  ],
+  "keywords": [
+   "Asian Paints",
+   "SmartCare",
+   "chemical drum",
+   "industrial container",
+   "blue plastic barrel",
+   "construction chemicals"
+  ]
+ },
+ "/images/products/construction-chemicals/oxi drum.jpeg": {
+  "looks_like": "A large blue industrial plastic drum with white branding text and a logo printed on the side.",
+  "pattern": "solid color",
+  "shape": "cylindrical drum",
+  "colors": [
+   "blue",
+   "white"
+  ],
+  "keywords": [
+   "blue drum",
+   "chemical container",
+   "industrial barrel",
+   "Oxi drum",
+   "Keaterra chemicals",
+   "plastic storage drum",
+   "construction chemical packaging"
+  ]
+ },
+ "/images/products/construction-chemicals/sika drum.jpeg": {
+  "looks_like": "A large yellow cylindrical plastic drum featuring the red Sika logo and branding text on the front.",
+  "pattern": "solid color",
+  "shape": "cylindrical drum",
+  "colors": [
+   "yellow",
+   "red",
+   "black"
+  ],
+  "keywords": [
+   "Sika drum",
+   "construction chemical container",
+   "yellow plastic barrel",
+   "industrial chemical drum",
+   "Sika India packaging",
+   "large storage drum"
+  ]
+ },
+ "/images/products/oxide-colours/Lanxess colour.jpeg": {
+  "looks_like": "A large white industrial bag with black printed text and a red line under the Lanxess brand name.",
+  "pattern": "text and grid lines",
+  "shape": "powder bag",
+  "colors": [
+   "white",
+   "black",
+   "red"
+  ],
+  "keywords": [
+   "Lanxess",
+   "oxide pigment",
+   "industrial bag",
+   "Bayferrox",
+   "construction chemical",
+   "powder packaging",
+   "chemical supply"
+  ]
+ },
+ "/images/products/oxide-colours/Oxi colour.jpeg": {
+  "looks_like": "A large, rectangular plastic bag containing synthetic iron oxide pigment with bold black, orange, and yellow branding.",
+  "pattern": "geometric color blocks",
+  "shape": "powder bag",
+  "colors": [
+   "black",
+   "orange",
+   "yellow",
+   "white"
+  ],
+  "keywords": [
+   "oxide pigment",
+   "synthetic iron oxide",
+   "Keaterra Oxi",
+   "construction color",
+   "yellow pigment",
+   "industrial powder bag",
+   "UV resistant pigment"
+  ]
+ }
+}

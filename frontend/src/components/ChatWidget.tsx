@@ -12,6 +12,7 @@ type Message = {
   products?: Product[];
   needsWhatsapp?: boolean;
   welcome?: boolean; // the greeting is shown but not sent to the AI
+  imageUrl?: string; // photo the customer sent (photo search)
 };
 
 const LANGUAGE_KEY = "isi-chat-language";
@@ -19,7 +20,16 @@ const LANGUAGE_KEY = "isi-chat-language";
 // Text for each answer language
 const LANGUAGES: Record<
   Language,
-  { label: string; sample: string; emoji: string; welcome: string; placeholder: string; suggestions: string[] }
+  {
+    label: string;
+    sample: string;
+    emoji: string;
+    welcome: string;
+    placeholder: string;
+    suggestions: string[];
+    photoChip: string;
+    photoSent: string;
+  }
 > = {
   hindi: {
     label: "हिंदी",
@@ -29,6 +39,8 @@ const LANGUAGES: Record<
       "नमस्ते 🙏 मैं Ask ISI हूँ, आपका AI सहायक। मोल्ड, 3D वॉल पैनल, टाइल मशीन, ऑक्साइड कलर या केमिकल के बारे में कुछ भी पूछिए। आप किसी भी भाषा में लिख या बोल सकते हैं!",
     placeholder: "अपना सवाल लिखें या 🎤 दबाकर बोलें…",
     suggestions: ["🧱 3D वॉल पैनल के डिज़ाइन दिखाओ", "🚗 पार्किंग टाइल के लिए कौन सा डिज़ाइन?", "⚙️ पेवर टाइल का बिज़नेस शुरू करना है", "🎨 ऑक्साइड कलर के बारे में बताओ"],
+    photoChip: "📷 फोटो भेजकर डिज़ाइन ढूँढें",
+    photoSent: "📷 इस फोटो जैसा डिज़ाइन ढूँढो",
   },
   english: {
     label: "English",
@@ -38,6 +50,8 @@ const LANGUAGES: Record<
       "Hello 🙏 I'm Ask ISI, your AI helper. Ask me anything about moulds, 3D wall panels, tile machines, oxide colours or chemicals. You can type or speak in any language!",
     placeholder: "Type or tap 🎤 to speak…",
     suggestions: ["🧱 Show me 3D wall panel designs", "🚗 Which design is best for parking?", "⚙️ I want to start a paver tile business", "🎨 Tell me about oxide colours"],
+    photoChip: "📷 Find a design from a photo",
+    photoSent: "📷 Find designs like this photo",
   },
   hinglish: {
     label: "Hinglish",
@@ -47,6 +61,8 @@ const LANGUAGES: Record<
       "Namaste 🙏 Main Ask ISI hoon, aapka AI helper. Moulds, 3D wall panels, tile machines, oxide colours ya chemicals ke baare mein kuch bhi poochiye. Aap kisi bhi language mein likh ya bol sakte hain!",
     placeholder: "Sawal likhiye ya 🎤 dabakar boliye…",
     suggestions: ["🧱 3D wall panel ke designs dikhao", "🚗 Parking tile ke liye kaunsa design?", "⚙️ Paver tile business shuru karna hai", "🎨 Oxide colours ke baare mein batao"],
+    photoChip: "📷 Photo bhejkar design dhoondho",
+    photoSent: "📷 Is photo jaisa design dhoondho",
   },
 };
 
@@ -67,6 +83,22 @@ type SpeechWindow = {
   webkitSpeechRecognition?: new () => SpeechRecognitionLike;
 };
 
+// Makes phone photos smaller (max 1280px) so they upload and get checked faster
+async function shrinkPhoto(file: File): Promise<Blob> {
+  try {
+    const bitmap = await createImageBitmap(file);
+    const scale = Math.min(1, 1280 / Math.max(bitmap.width, bitmap.height));
+    const canvas = document.createElement("canvas");
+    canvas.width = Math.round(bitmap.width * scale);
+    canvas.height = Math.round(bitmap.height * scale);
+    canvas.getContext("2d")?.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+    const blob = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, "image/jpeg", 0.85));
+    return blob ?? file;
+  } catch {
+    return file; // some formats (e.g. HEIC) can't be resized in the browser: send as it is
+  }
+}
+
 function welcomeMessage(lang: Language): Message {
   return { role: "assistant", content: LANGUAGES[lang].welcome, welcome: true };
 }
@@ -79,6 +111,7 @@ export default function ChatWidget() {
   const [sending, setSending] = useState(false);
   const listRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
+  const photoInputRef = useRef<HTMLInputElement>(null);
 
   // Voice
   const [speechSupported, setSpeechSupported] = useState(false);
@@ -168,6 +201,47 @@ export default function ChatWidget() {
       ]);
     } finally {
       setSending(false);
+    }
+  }
+
+  // ---------- Photo search: send a photo, get matching designs ----------
+  async function sendPhoto(file: File) {
+    if (!language || sending) return;
+    if (listening) recognitionRef.current?.stop();
+
+    const preview = URL.createObjectURL(file);
+    setMessages((list) => [...list, { role: "user", content: LANGUAGES[language].photoSent, imageUrl: preview }]);
+    setSending(true);
+
+    try {
+      const photo = await shrinkPhoto(file);
+      const form = new FormData();
+      form.append("photo", photo, photo === file ? file.name : "photo.jpg");
+      form.append("language", language);
+
+      const res = await fetch(`${API_URL}/assistant/photo-search`, { method: "POST", body: form });
+      const data = await res.json().catch(() => null);
+      if (!res.ok) {
+        const detail = typeof data?.detail === "string" ? data.detail : "Could not check the photo. Please try again.";
+        setMessages((list) => [...list, { role: "assistant", content: detail, needsWhatsapp: true }]);
+      } else {
+        setMessages((list) => [
+          ...list,
+          { role: "assistant", content: data.reply, products: data.products, needsWhatsapp: data.needs_whatsapp },
+        ]);
+      }
+    } catch {
+      setMessages((list) => [
+        ...list,
+        {
+          role: "assistant",
+          content: "I can't connect right now. Please check your internet, or send the photo to us on WhatsApp.",
+          needsWhatsapp: true,
+        },
+      ]);
+    } finally {
+      setSending(false);
+      if (photoInputRef.current) photoInputRef.current.value = ""; // allow choosing the same photo again
     }
   }
 
@@ -312,6 +386,10 @@ export default function ChatWidget() {
                         : "rounded-bl-md border border-sand/50 bg-white text-ink"
                     }`}
                   >
+                    {m.imageUrl && (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img src={m.imageUrl} alt="Photo you sent" className="mb-2 max-h-48 w-full rounded-xl object-cover" />
+                    )}
                     {m.content}
                   </div>
 
@@ -369,6 +447,13 @@ export default function ChatWidget() {
               {/* Quick questions (only at the start) */}
               {!askedSomething && !sending && (
                 <div className="flex flex-wrap gap-2 pt-1">
+                  <button
+                    type="button"
+                    onClick={() => photoInputRef.current?.click()}
+                    className="rounded-full border border-teal/40 bg-teal/10 px-3 py-1.5 text-left text-xs font-semibold text-teal transition hover:-translate-y-0.5 hover:border-teal"
+                  >
+                    {text.photoChip}
+                  </button>
                   {text.suggestions.map((s) => (
                     <button
                       key={s}
@@ -422,6 +507,26 @@ export default function ChatWidget() {
                     </button>
                   </>
                 )}
+                <input
+                  ref={photoInputRef}
+                  type="file"
+                  accept="image/*"
+                  className="hidden"
+                  onChange={(e) => {
+                    const file = e.target.files?.[0];
+                    if (file) sendPhoto(file);
+                  }}
+                />
+                <button
+                  type="button"
+                  onClick={() => photoInputRef.current?.click()}
+                  disabled={sending || listening}
+                  aria-label="Send a photo to find matching designs"
+                  title="Find designs from a photo"
+                  className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-teal/40 bg-cream text-lg transition hover:bg-teal/10 disabled:opacity-40"
+                >
+                  📷
+                </button>
                 <input
                   ref={inputRef}
                   value={input}
