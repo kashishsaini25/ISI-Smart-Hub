@@ -6,6 +6,7 @@ from sqlalchemy import select, text
 from sqlalchemy.orm import Session
 
 from app.admin_routes import router as admin_router
+from app.assistant import router as assistant_router
 from app.database import get_db
 from app.entries_routes import router as entries_router
 from app.reminders_routes import router as reminders_router
@@ -14,8 +15,8 @@ from app.schemas import ProductPublic
 
 app = FastAPI(
     title="ISI Smart Hub API",
-    description="Backend for ISI (Indian Silicon Industry): catalog, owner panel, stock, smart entries and reminders",
-    version="0.7.0",
+    description="Backend for ISI (Indian Silicon Industry): catalog, owner panel, stock, smart entries, reminders and customer assistant",
+    version="0.8.0",
 )
 
 # Website addresses allowed to call this API.
@@ -37,6 +38,9 @@ app.add_middleware(
 app.include_router(admin_router)    # login, stock manager
 app.include_router(entries_router)  # smart entries (AI bills, voice, typed)
 app.include_router(reminders_router)  # low stock, payment due, repeat orders
+
+# Public routes
+app.include_router(assistant_router)  # "Ask ISI" chat for customers
 
 
 @app.get("/")

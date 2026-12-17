@@ -1,7 +1,11 @@
+import ChatWidget from "@/components/ChatWidget";
 import { GENERAL_ENQUIRY_LINK } from "@/lib/site";
 
+// Floating buttons on every customer page: "Ask ISI" AI chat + WhatsApp
 export default function WhatsAppFloat() {
   return (
+    <>
+    <ChatWidget />
     <a
       href={GENERAL_ENQUIRY_LINK}
       target="_blank"
@@ -28,5 +32,6 @@ export default function WhatsAppFloat() {
         </span>
       </span>
     </a>
+    </>
   );
 }
