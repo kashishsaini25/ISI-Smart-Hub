@@ -79,6 +79,12 @@ export default function AdminStockPage() {
             >
               🤖 Smart entries
             </a>
+            <a
+              href="/admin/reminders"
+              className="rounded-full bg-ochre-dark px-4 py-2 text-sm font-semibold text-cream hover:bg-ochre"
+            >
+              🔔 Reminders
+            </a>
             <a href="/" target="_blank" className="rounded-full border border-sand px-4 py-2 text-sm hover:border-terracotta">
               View website
             </a>
@@ -105,6 +111,20 @@ export default function AdminStockPage() {
             </p>
           </div>
           <span className="rounded-full bg-terracotta px-5 py-2.5 text-sm font-semibold text-cream">Open Smart entries →</span>
+        </a>
+
+        {/* Quick link to reminders */}
+        <a
+          href="/admin/reminders"
+          className="-mt-4 mb-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl border-2 border-ochre/50 bg-white/80 p-5 transition hover:border-ochre-dark"
+        >
+          <div>
+            <p className="font-serif text-2xl">🔔 Today&apos;s reminders</p>
+            <p className="text-sm text-ink/60">
+              📦 Low stock · 💰 Payments due · 🔁 Customers to call back, with one-tap WhatsApp messages.
+            </p>
+          </div>
+          <span className="rounded-full bg-ochre-dark px-5 py-2.5 text-sm font-semibold text-cream">Open Reminders →</span>
         </a>
 
         {/* Summary cards */}

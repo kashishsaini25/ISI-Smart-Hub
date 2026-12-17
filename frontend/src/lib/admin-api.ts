@@ -51,6 +51,50 @@ export type Entry = {
   items: EntryItem[];
 };
 
+export type LowStockReminder = {
+  product_id: number;
+  name: string;
+  code: string | null;
+  category: string | null;
+  current_stock: number;
+  low_stock_alert: number;
+  unit: string | null;
+  out_of_stock: boolean;
+};
+
+export type PaymentReminder = {
+  entry_id: number;
+  bill_number: string | null;
+  bill_date: string | null;
+  customer_id: number | null;
+  customer_name: string | null;
+  phone: string | null;
+  city: string | null;
+  total_amount: number | null;
+  amount_paid: number | null;
+  amount_due: number | null;
+  days_since_sale: number | null;
+  overdue: boolean;
+  payment_status: string;
+};
+
+export type RepeatOrderReminder = {
+  customer_id: number;
+  name: string | null;
+  phone: string | null;
+  city: string | null;
+  last_purchase_at: string;
+  days_since: number;
+  last_items: string[];
+};
+
+export type Reminders = {
+  settings: { reorder_days: number; payment_grace_days: number };
+  low_stock: LowStockReminder[];
+  payments: PaymentReminder[];
+  repeat_orders: RepeatOrderReminder[];
+};
+
 export class UnauthorizedError extends Error {}
 
 // ---------- Token (entry pass) storage in this browser ----------
