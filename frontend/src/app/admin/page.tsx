@@ -85,6 +85,12 @@ export default function AdminStockPage() {
             >
               🔔 Reminders
             </a>
+            <a
+              href="/admin/reports"
+              className="rounded-full bg-teal px-4 py-2 text-sm font-semibold text-cream hover:brightness-110"
+            >
+              📊 Reports
+            </a>
             <a href="/" target="_blank" className="rounded-full border border-sand px-4 py-2 text-sm hover:border-terracotta">
               View website
             </a>

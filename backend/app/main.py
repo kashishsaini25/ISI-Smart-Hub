@@ -10,14 +10,15 @@ from app.assistant import router as assistant_router
 from app.database import get_db
 from app.entries_routes import router as entries_router
 from app.reminders_routes import router as reminders_router
+from app.reports_routes import router as reports_router
 from app.models import Product
 from app.photo_search import router as photo_search_router
 from app.schemas import ProductPublic
 
 app = FastAPI(
     title="ISI Smart Hub API",
-    description="Backend for ISI (Indian Silicon Industry): catalog, owner panel, stock, smart entries, reminders, customer assistant and photo search",
-    version="0.9.0",
+    description="Backend for ISI (Indian Silicon Industry): catalog, owner panel, stock, smart entries, reminders, reports, customer assistant and photo search",
+    version="1.0.0",
 )
 
 # Website addresses allowed to call this API.
@@ -39,6 +40,7 @@ app.add_middleware(
 app.include_router(admin_router)    # login, stock manager
 app.include_router(entries_router)  # smart entries (AI bills, voice, typed)
 app.include_router(reminders_router)  # low stock, payment due, repeat orders
+app.include_router(reports_router)  # sales reports
 
 # Public routes
 app.include_router(assistant_router)  # "Ask ISI" chat for customers
