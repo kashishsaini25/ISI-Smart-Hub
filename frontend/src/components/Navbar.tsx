@@ -10,11 +10,11 @@ export default function Navbar({ hasGallery }: { hasGallery: boolean }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
   const links = [
-    { href: "#categories", label: "Categories" },
-    { href: "#products", label: "Products" },
-    { href: "#why", label: "Why ISI" },
-    ...(hasGallery ? [{ href: "#gallery", label: "Gallery" }] : []),
-    { href: "#contact", label: "Contact" },
+    { href: "/#categories", label: "Categories" },
+    { href: "/#products", label: "Products" },
+    { href: "/#why", label: "Why ISI" },
+    ...(hasGallery ? [{ href: "/#gallery", label: "Gallery" }] : []),
+    { href: "/#contact", label: "Contact" },
   ];
 
   // Shrink the bar and fill the progress line while scrolling
@@ -43,7 +43,7 @@ export default function Navbar({ hasGallery }: { hasGallery: boolean }) {
           scrolled ? "py-2" : "py-4"
         }`}
       >
-        <a href="#top" className="group flex items-center gap-3">
+        <a href="/" className="group flex items-center gap-3">
           <Image
             src="/images/logo/isi-logo.png"
             alt="Indian Silicon Industry (ISI) logo"

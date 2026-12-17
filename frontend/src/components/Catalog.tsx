@@ -39,12 +39,6 @@ export default function Catalog({ products }: { products: Product[] }) {
     );
   }, [products, active, query]);
 
-  function chooseCategory(slug: string) {
-    setActive(slug);
-    setVisible(PAGE_SIZE);
-    document.getElementById("products")?.scrollIntoView({ behavior: "smooth" });
-  }
-
   return (
     <>
       {/* Category cards */}
@@ -67,9 +61,8 @@ export default function Catalog({ products }: { products: Product[] }) {
             const color = CARD_COLORS[i % CARD_COLORS.length];
             return (
             <Reveal key={cat.slug} delay={(i % 5) * 90} variant="zoom">
-              <button
-                type="button"
-                onClick={() => chooseCategory(cat.slug)}
+              <a
+                href={`/products/${cat.slug}`}
                 className="group relative block aspect-[4/5] w-full overflow-hidden rounded-2xl text-left shadow-sm ring-1 ring-sand/40 transition duration-500 hover:-translate-y-1.5 hover:shadow-2xl hover:shadow-terracotta/25"
               >
                 <Image
@@ -90,7 +83,7 @@ export default function Catalog({ products }: { products: Product[] }) {
                     Explore →
                   </p>
                 </div>
-              </button>
+              </a>
             </Reveal>
             );
           })}

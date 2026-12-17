@@ -70,11 +70,11 @@ const SOCIALS = [
 ].filter((s) => s.href); // hide any that are not filled in
 
 const QUICK_LINKS = [
-  { href: "#top", label: "Home", emoji: "🏠" },
-  { href: "#categories", label: "Categories", emoji: "🗂️" },
-  { href: "#products", label: "All products", emoji: "🛒" },
-  { href: "#why", label: "Why ISI", emoji: "⭐" },
-  { href: "#contact", label: "Contact", emoji: "📞" },
+  { href: "/", label: "Home", emoji: "🏠" },
+  { href: "/#categories", label: "Categories", emoji: "🗂️" },
+  { href: "/#products", label: "All products", emoji: "🛒" },
+  { href: "/#why", label: "Why ISI", emoji: "⭐" },
+  { href: "/#contact", label: "Contact", emoji: "📞" },
 ];
 
 const CATEGORY_EMOJI: Record<string, string> = {
@@ -138,7 +138,7 @@ export default function Footer() {
       <div className="mx-auto grid max-w-7xl gap-12 px-5 py-14 sm:grid-cols-2 lg:grid-cols-[1.5fr_0.9fr_1fr_1.1fr]">
         {/* Brand + socials */}
         <Reveal>
-          <a href="#top" className="group flex items-center gap-3">
+          <a href="/" className="group flex items-center gap-3">
             <Image
               src="/images/logo/isi-logo.png"
               alt="Indian Silicon Industry (ISI) logo"
@@ -204,7 +204,7 @@ export default function Footer() {
           <ul className="mt-4 space-y-2.5 text-sm">
             {CATEGORIES.map((cat) => (
               <li key={cat.slug}>
-                <a href="#categories" className="group inline-flex items-center gap-2 transition hover:translate-x-1 hover:text-ochre">
+                <a href={`/products/${cat.slug}`} className="group inline-flex items-center gap-2 transition hover:translate-x-1 hover:text-ochre">
                   <span className="transition duration-300 group-hover:scale-125">{CATEGORY_EMOJI[cat.slug] ?? "•"}</span>
                   {cat.label}
                 </a>
