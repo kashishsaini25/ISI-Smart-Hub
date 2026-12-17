@@ -1,12 +1,22 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-cream: #f7f1e6;
-  --color-sand: #cdb68c;
-  --color-sand-light: #e8dcc4;
-  --color-terracotta: #7a4433;
-  --color-terracotta-dark: #5e3326;
-  --color-ink: #2b211c;
+  /* Base colours (warm, not plain white) */
+  --color-cream: #f6ead9;
+  --color-sand: #d8b47a;
+  --color-sand-light: #f0dcbc;
+  --color-terracotta: #a3472b;
+  --color-terracotta-dark: #7a321d;
+  --color-ink: #2b1d16;
+
+  /* Brighter earthy accents, inspired by oxide colours */
+  --color-ochre: #e39a2d;
+  --color-ochre-dark: #b06f12;
+  --color-clay: #cc6440;
+  --color-moss: #5e8a3c;
+  --color-teal: #1f7370;
+  --color-peach: #f7cfa6;
+
   --font-serif: var(--font-cormorant), Georgia, serif;
   --font-sans: var(--font-manrope), system-ui, sans-serif;
 }
@@ -21,27 +31,142 @@ body {
   font-family: var(--font-sans);
 }
 
-/* Intro + entrance animations */
+::selection {
+  background: var(--color-terracotta);
+  color: var(--color-cream);
+}
+
+/* ---------------- Keyframes ---------------- */
 @keyframes splash-logo {
-  0% { opacity: 0; transform: scale(0.85); }
-  100% { opacity: 1; transform: scale(1); }
+  0% { opacity: 0; transform: scale(0.8) rotate(-8deg); }
+  100% { opacity: 1; transform: scale(1) rotate(0); }
 }
 @keyframes splash-text {
-  from { opacity: 0; transform: translateY(10px); }
+  from { opacity: 0; transform: translateY(12px); letter-spacing: 0.2em; }
   to { opacity: 1; transform: none; }
+}
+@keyframes splash-bar {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
 }
 @keyframes fade-up {
-  from { opacity: 0; transform: translateY(18px); }
+  from { opacity: 0; transform: translateY(24px); }
   to { opacity: 1; transform: none; }
 }
-.animate-splash-logo { animation: splash-logo 0.9s ease-out both; }
-.animate-splash-text { animation: splash-text 0.6s ease-out 0.5s both; }
-.animate-fade-up { animation: fade-up 0.8s ease-out both; }
+@keyframes ken-burns {
+  from { transform: scale(1); }
+  to { transform: scale(1.14); }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+@keyframes blob {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(40px, -30px) scale(1.1); }
+  66% { transform: translate(-30px, 20px) scale(0.95); }
+}
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes spin-slow {
+  to { transform: rotate(360deg); }
+}
+@keyframes ping-soft {
+  0% { transform: scale(1); opacity: 0.55; }
+  80%, 100% { transform: scale(1.7); opacity: 0; }
+}
+@keyframes word-in {
+  from { opacity: 0; transform: translateY(55%); filter: blur(6px); }
+  to { opacity: 1; transform: none; filter: blur(0); }
+}
+@keyframes gradient-pan {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+@keyframes tile-pan {
+  from { background-position: 0 0; }
+  to { background-position: 48px 48px; }
+}
 
+/* ---------------- Animation helpers ---------------- */
+.animate-splash-logo { animation: splash-logo 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.animate-splash-text { animation: splash-text 0.7s ease-out 0.45s both; }
+.animate-splash-bar { animation: splash-bar 1.4s ease-in-out both; transform-origin: left; }
+.animate-fade-up { animation: fade-up 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.animate-ken-burns { animation: ken-burns 16s ease-in-out infinite alternate; }
+.animate-float { animation: float 7s ease-in-out infinite; }
+.animate-blob { animation: blob 18s ease-in-out infinite; }
+.animate-marquee { animation: marquee 38s linear infinite; }
+.animate-spin-slow { animation: spin-slow 14s linear infinite; }
+.animate-spin-fast { animation: spin-slow 2.2s linear infinite; }
+.animate-ping-soft { animation: ping-soft 2.4s cubic-bezier(0, 0, 0.2, 1) infinite; }
+.animate-tile-pan { animation: tile-pan 8s linear infinite; }
+.animate-word-in { animation: word-in 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.animate-gradient { background-size: 200% 200%; animation: gradient-pan 14s ease-in-out infinite; }
+
+/* Soft dot pattern (hero background) */
+.bg-dots {
+  background-image: radial-gradient(rgb(122 68 51 / 0.13) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* Tile-grid pattern (dark and terracotta sections) */
+.bg-tiles {
+  background-image:
+    linear-gradient(rgb(247 241 230 / 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(247 241 230 / 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Light sweep across buttons on hover */
+.btn-shine {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.btn-shine::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(120deg, transparent 30%, rgb(255 255 255 / 0.35) 50%, transparent 70%);
+  transform: translateX(-120%);
+  transition: transform 0.8s ease;
+}
+.btn-shine:hover::after {
+  transform: translateX(120%);
+}
+
+/* ---------------- Scroll reveal (used by <Reveal>) ---------------- */
+.reveal {
+  opacity: 0;
+  transition:
+    opacity 0.9s cubic-bezier(0.2, 0.7, 0.2, 1),
+    transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition-delay: var(--delay, 0ms);
+}
+.reveal[data-reveal="up"] { transform: translateY(32px); }
+.reveal[data-reveal="zoom"] { transform: scale(0.94); }
+.reveal[data-reveal="left"] { transform: translateX(-36px); }
+.reveal[data-reveal="right"] { transform: translateX(36px); }
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* People who turn off motion in their phone/computer settings see no animation */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
     animation-delay: 0ms !important;
+    transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
   }
 }

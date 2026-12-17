@@ -15,6 +15,9 @@ export const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "";
 
 export const PHONES = ["97975 40063", "90708 56232", "94196 15254"];
 export const INSTAGRAM_URL = "https://www.instagram.com/indian_silicon_industry/";
+// If one is left empty "", its icon is hidden on the website.
+export const FACEBOOK_URL = "https://www.facebook.com/share/1DHYEHxic3/";
+export const EMAIL = "indiansiliconindustry@gmail.com";
 
 // Category cards: slug must match the folder names used for products
 export const CATEGORIES = [
