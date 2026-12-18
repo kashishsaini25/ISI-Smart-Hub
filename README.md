@@ -10,7 +10,6 @@ I built ISI Smart Hub to fix two everyday problems I saw at our shop:
 So the project has two parts: a website where customers can see every design and ask questions, and an owner panel where my family can update stock just by uploading a bill photo, speaking, or typing a line.
 
 **Live site:** https://isi-smart-hub-opal.vercel.app
-**Demo video:** coming soon
 
 ---
 
