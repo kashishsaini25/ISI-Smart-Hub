@@ -170,3 +170,101 @@ body {
     transform: none !important;
   }
 }
+/* ---------------- Part 1 upgrade: tilt cards, shimmer text ---------------- */
+
+/* 3D tilt (used by <TiltCard>) */
+.tilt {
+  position: relative;
+  transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform 0.25s ease-out;
+  will-change: transform;
+}
+.tilt-glare {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  border-radius: inherit;
+  background: radial-gradient(circle at var(--gx, 50%) var(--gy, 50%), rgb(255 255 255 / 0.4), transparent 55%);
+  mix-blend-mode: soft-light;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.tilt:hover .tilt-glare {
+  opacity: 1;
+}
+
+/* Moving colour gradient inside a word (light backgrounds) */
+.text-shimmer {
+  background-image: linear-gradient(90deg, var(--color-terracotta), var(--color-ochre), var(--color-teal), var(--color-clay), var(--color-terracotta));
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  padding-right: 0.15em;
+  animation: shimmer-text 8s linear infinite;
+}
+/* Same, brighter colours for dark backgrounds */
+.text-shimmer-light {
+  background-image: linear-gradient(90deg, var(--color-ochre), var(--color-peach), #7fd1ca, var(--color-sand), var(--color-ochre));
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  padding-right: 0.15em;
+  animation: shimmer-text 8s linear infinite;
+}
+@keyframes shimmer-text {
+  from { background-position: 0% 50%; }
+  to { background-position: 300% 50%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tilt { transform: none !important; }
+  .text-shimmer, .text-shimmer-light { animation: none !important; }
+}
+/* ---------------- Part 2: 3D product viewer ---------------- */
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes viewer-in {
+  from { opacity: 0; transform: translateY(40px) scale(0.9); }
+  to { opacity: 1; transform: none; }
+}
+/* Product spins in a full circle and grows */
+@keyframes spin-reveal {
+  0% { opacity: 0; transform: perspective(1000px) rotateY(-360deg) scale(0.4); }
+  40% { opacity: 1; }
+  100% { opacity: 1; transform: perspective(1000px) rotateY(0deg) scale(1); }
+}
+/* Slow left-right turn, like a display stand */
+@keyframes turntable {
+  0%, 100% { transform: perspective(1000px) rotateY(-22deg) rotateX(5deg) translateY(0); }
+  50% { transform: perspective(1000px) rotateY(22deg) rotateX(-3deg) translateY(-10px); }
+}
+@keyframes floor-shadow {
+  0%, 100% { transform: scaleX(1); opacity: 0.55; }
+  50% { transform: scaleX(0.82); opacity: 0.35; }
+}
+@keyframes viewer-shine {
+  0%, 60% { transform: translateX(-130%) skewX(-20deg); }
+  100% { transform: translateX(230%) skewX(-20deg); }
+}
+
+.animate-fade-in { animation: fade-in 0.35s ease-out both; }
+.animate-viewer-in { animation: viewer-in 0.55s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.animate-spin-reveal { animation: spin-reveal 1.4s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.animate-turntable { animation: turntable 6s ease-in-out 1.4s infinite; }
+.animate-floor-shadow { animation: floor-shadow 6s ease-in-out 1.4s infinite; }
+
+/* Light sweep across the product photo */
+.viewer-shine {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.45), transparent);
+  animation: viewer-shine 3.5s ease-in-out 1.6s infinite;
+  transform: translateX(-130%) skewX(-20deg);
+}

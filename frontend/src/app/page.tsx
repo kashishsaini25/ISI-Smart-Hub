@@ -1,11 +1,14 @@
 import Image from "next/image";
 import Catalog from "@/components/Catalog";
 import CountUp from "@/components/CountUp";
+import CursorGlow from "@/components/CursorGlow";
 import Footer from "@/components/Footer";
 import IntroSplash from "@/components/IntroSplash";
 import Navbar from "@/components/Navbar";
 import Reveal from "@/components/Reveal";
 import RotatingWord from "@/components/RotatingWord";
+import TiltCard from "@/components/TiltCard";
+import Wave from "@/components/Wave";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
 import galleryImages from "@/lib/gallery.json";
 import { API_URL, EMAIL, GENERAL_ENQUIRY_LINK, PHONES, Product } from "@/lib/site";
@@ -122,6 +125,8 @@ export default async function Home() {
             <div className="animate-blob absolute right-0 top-1/4 h-[28rem] w-[28rem] rounded-full bg-clay/30 blur-3xl [animation-delay:-6s]" />
             <div className="animate-blob absolute bottom-0 left-1/3 h-80 w-80 rounded-full bg-teal/20 blur-3xl [animation-delay:-12s]" />
           </div>
+          {/* Light that follows the mouse */}
+          <CursorGlow />
 
           <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 py-16 lg:grid-cols-2 lg:py-24">
             <div>
@@ -224,6 +229,7 @@ export default async function Home() {
                   <div key={img.src} className={i % 3 === 1 ? "translate-y-8" : ""}>
                     <div className="animate-fade-up" style={{ animationDelay: `${AFTER_INTRO + 200 + i * 120}ms` }}>
                       <div className="animate-float" style={{ animationDelay: `${i * -1.3}s` }}>
+                        <TiltCard className="rounded-3xl" max={12}>
                         <div className="group relative aspect-[3/4] overflow-hidden rounded-3xl shadow-xl ring-1 ring-white/60">
                           <Image
                             src={img.src}
@@ -239,6 +245,7 @@ export default async function Home() {
                             {img.alt}
                           </p>
                         </div>
+                        </TiltCard>
                       </div>
                     </div>
                   </div>
@@ -281,34 +288,7 @@ export default async function Home() {
         {/* ---------------- Categories + Products ---------------- */}
         <Catalog products={products} />
 
-        {/* ---------------- Why ISI ---------------- */}
-        <section id="why" className="relative isolate scroll-mt-16 overflow-hidden bg-gradient-to-br from-ink via-[#3d2317] to-terracotta-dark py-24 text-cream">
-          <div aria-hidden className="bg-tiles absolute inset-0 -z-10" />
-          <div aria-hidden className="animate-blob absolute -right-20 -top-20 -z-10 h-96 w-96 rounded-full bg-ochre/15 blur-3xl" />
-
-          <div className="mx-auto max-w-7xl px-5">
-            <Reveal>
-              <p className="text-xs font-semibold uppercase tracking-[0.3em] text-ochre">Why ISI</p>
-              <h2 className="mt-2 font-serif text-4xl md:text-5xl">
-                Trusted by <span className="italic text-sand">tile makers</span>
-              </h2>
-            </Reveal>
-
-            <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-              {WHY_ISI.map((item, i) => (
-                <Reveal key={item.title} delay={i * 120} className="h-full">
-                  <div className="group h-full rounded-3xl border border-sand/20 bg-white/[0.03] p-7 transition duration-500 hover:-translate-y-2 hover:border-ochre/60 hover:bg-white/[0.07]">
-                    <div className={`flex h-12 w-12 items-center justify-center rounded-2xl transition duration-500 group-hover:rotate-6 group-hover:scale-110 ${WHY_COLORS[i]}`}>
-                      <Icon d={item.icon} />
-                    </div>
-                    <p className="mt-6 font-serif text-3xl text-sand">{item.title}</p>
-                    <p className="mt-3 text-sm leading-relaxed text-cream/75">{item.text}</p>
-                  </div>
-                </Reveal>
-              ))}
-            </div>
-          </div>
-        </section>
+        <Wave top="#0f2f2e" bottom="#f6ead9" />
 
         {/* ---------------- How to order ---------------- */}
         <section className="relative bg-gradient-to-b from-cream via-[#f3e4cc] to-[#e6ead8] py-24">
@@ -316,7 +296,7 @@ export default async function Home() {
           <Reveal>
             <p className="text-xs font-semibold uppercase tracking-[0.3em] text-terracotta">How to order</p>
             <h2 className="mt-2 font-serif text-4xl md:text-5xl">
-              Three <span className="italic text-clay">simple</span> steps
+              Three <span className="text-shimmer italic">simple</span> steps
             </h2>
           </Reveal>
 
@@ -336,6 +316,37 @@ export default async function Home() {
               </Reveal>
             ))}
           </div>
+          </div>
+        </section>
+
+        <Wave top="#e6ead8" bottom="#2b1d16" flip />
+
+        {/* ---------------- Why ISI ---------------- */}
+        <section id="why" className="relative isolate scroll-mt-16 overflow-hidden bg-gradient-to-b from-ink via-[#3d2317] to-terracotta-dark py-24 text-cream">
+          <div aria-hidden className="bg-tiles absolute inset-0 -z-10" />
+          <div aria-hidden className="animate-blob absolute -right-20 -top-20 -z-10 h-96 w-96 rounded-full bg-ochre/15 blur-3xl" />
+
+          <div className="mx-auto max-w-7xl px-5">
+            <Reveal>
+              <p className="text-xs font-semibold uppercase tracking-[0.3em] text-ochre">Why ISI</p>
+              <h2 className="mt-2 font-serif text-4xl md:text-5xl">
+                Trusted by <span className="text-shimmer-light italic">tile makers</span>
+              </h2>
+            </Reveal>
+
+            <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+              {WHY_ISI.map((item, i) => (
+                <Reveal key={item.title} delay={i * 120} className="h-full">
+                  <div className="group h-full rounded-3xl border border-sand/20 bg-white/[0.03] p-7 transition duration-500 hover:-translate-y-2 hover:border-ochre/60 hover:bg-white/[0.07]">
+                    <div className={`flex h-12 w-12 items-center justify-center rounded-2xl transition duration-500 group-hover:rotate-6 group-hover:scale-110 ${WHY_COLORS[i]}`}>
+                      <Icon d={item.icon} />
+                    </div>
+                    <p className="mt-6 font-serif text-3xl text-sand">{item.title}</p>
+                    <p className="mt-3 text-sm leading-relaxed text-cream/75">{item.text}</p>
+                  </div>
+                </Reveal>
+              ))}
+            </div>
           </div>
         </section>
 
