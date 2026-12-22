@@ -8,6 +8,7 @@ import Navbar from "@/components/Navbar";
 import Reveal from "@/components/Reveal";
 import RotatingWord from "@/components/RotatingWord";
 import TiltCard from "@/components/TiltCard";
+import WhyISI from "@/components/WhyISI";
 import Wave from "@/components/Wave";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
 import galleryImages from "@/lib/gallery.json";
@@ -58,44 +59,6 @@ async function getProducts(): Promise<Product[]> {
   if (!res.ok) throw new Error(`Could not load products (status ${res.status})`);
   return res.json();
 }
-
-function Icon({ d }: { d: string }) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className="h-6 w-6">
-      <path strokeLinecap="round" strokeLinejoin="round" d={d} />
-    </svg>
-  );
-}
-
-const WHY_COLORS = [
-  "bg-ochre/20 text-ochre",
-  "bg-clay/25 text-[#f08a62]",
-  "bg-moss/25 text-[#a3cf7e]",
-  "bg-teal/30 text-[#7fd1ca]",
-];
-
-const WHY_ISI = [
-  {
-    title: "25+ Years",
-    text: "Two decades of experience serving tile and paver makers.",
-    icon: "M12 7v5l3 2m6-2a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z",
-  },
-  {
-    title: "500+ Designs",
-    text: "Paver, tile, ceiling and 3D wall panel moulds in every style.",
-    icon: "M4 4h7v7H4V4Zm9 0h7v7h-7V4ZM4 13h7v7H4v-7Zm9 0h7v7h-7v-7Z",
-  },
-  {
-    title: "Complete Setups",
-    text: "Moulds, machines, oxide colours and chemicals from one place.",
-    icon: "m12 3-9 5 9 5 9-5-9-5Zm-9 9 9 5 9-5m-18 4 9 5 9-5",
-  },
-  {
-    title: "Wholesale Rates",
-    text: "Quantity-based pricing. Message us for the best rate.",
-    icon: "M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9-9-9Zm5-4.5h.01",
-  },
-];
 
 const STEP_COLORS = ["from-terracotta to-clay", "from-ochre-dark to-ochre", "from-teal to-moss"];
 
@@ -321,34 +284,8 @@ export default async function Home() {
 
         <Wave top="#e6ead8" bottom="#2b1d16" flip />
 
-        {/* ---------------- Why ISI ---------------- */}
-        <section id="why" className="relative isolate scroll-mt-16 overflow-hidden bg-gradient-to-b from-ink via-[#3d2317] to-terracotta-dark py-24 text-cream">
-          <div aria-hidden className="bg-tiles absolute inset-0 -z-10" />
-          <div aria-hidden className="animate-blob absolute -right-20 -top-20 -z-10 h-96 w-96 rounded-full bg-ochre/15 blur-3xl" />
-
-          <div className="mx-auto max-w-7xl px-5">
-            <Reveal>
-              <p className="text-xs font-semibold uppercase tracking-[0.3em] text-ochre">Why ISI</p>
-              <h2 className="mt-2 font-serif text-4xl md:text-5xl">
-                Trusted by <span className="text-shimmer-light italic">tile makers</span>
-              </h2>
-            </Reveal>
-
-            <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-              {WHY_ISI.map((item, i) => (
-                <Reveal key={item.title} delay={i * 120} className="h-full">
-                  <div className="group h-full rounded-3xl border border-sand/20 bg-white/[0.03] p-7 transition duration-500 hover:-translate-y-2 hover:border-ochre/60 hover:bg-white/[0.07]">
-                    <div className={`flex h-12 w-12 items-center justify-center rounded-2xl transition duration-500 group-hover:rotate-6 group-hover:scale-110 ${WHY_COLORS[i]}`}>
-                      <Icon d={item.icon} />
-                    </div>
-                    <p className="mt-6 font-serif text-3xl text-sand">{item.title}</p>
-                    <p className="mt-3 text-sm leading-relaxed text-cream/75">{item.text}</p>
-                  </div>
-                </Reveal>
-              ))}
-            </div>
-          </div>
-        </section>
+        {/* ---------------- Why ISI (flip cards) ---------------- */}
+        <WhyISI />
 
         {/* ---------------- Gallery: shows only when photos exist ---------------- */}
         {gallery.length > 0 && (
