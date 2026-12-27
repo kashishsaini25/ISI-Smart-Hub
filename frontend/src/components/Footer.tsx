@@ -74,7 +74,8 @@ const QUICK_LINKS = [
   { href: "/#categories", label: "Categories", emoji: "🗂️" },
   { href: "/#products", label: "All products", emoji: "🛒" },
   { href: "/#why", label: "Why ISI", emoji: "⭐" },
-  { href: "/guides", label: "Guides", emoji: "📚" },
+  { href: "/about", label: "About us", emoji: "👋" },
+  { href: "/contact", label: "Contact", emoji: "📞" },
 ];
 
 const CATEGORY_EMOJI: Record<string, string> = {
