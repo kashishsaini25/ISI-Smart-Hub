@@ -13,8 +13,8 @@ export type Product = {
 export const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "http://127.0.0.1:8000";
 export const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "";
 
-// The website's main address. Change it when the domain indiansiliconindustry.com is bought.
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://isi-smart-hub-opal.vercel.app";
+// The website's main address. Change it if the Netlify name or a future domain changes.
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://indiansiliconindustry.netlify.app";
 
 export const PHONES = ["97975 40063", "90708 56232", "94196 15254"];
 export const INSTAGRAM_URL = "https://www.instagram.com/indian_silicon_industry/";
