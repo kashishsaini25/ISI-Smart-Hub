@@ -5,6 +5,7 @@ import { useCallback, useState } from "react";
 import ProductViewer from "@/components/ProductViewer";
 import Reveal from "@/components/Reveal";
 import TiltCard from "@/components/TiltCard";
+import { productPath } from "@/lib/product-url";
 import { CATEGORIES, Product, productEnquiryLink } from "@/lib/site";
 
 // Each category gets its own colour (used on cards, badges and lines)
@@ -31,6 +32,7 @@ export default function ProductGrid({ products, className = "" }: { products: Pr
       <div className={`grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 ${className}`}>
         {products.map((product, i) => {
           const color = colorFor(product.category_slug);
+          const page = productPath(product);
           return (
             <Reveal key={product.id} delay={(i % 4) * 80} className="h-full">
               <TiltCard className="h-full rounded-2xl" max={6}>
@@ -67,7 +69,15 @@ export default function ProductGrid({ products, className = "" }: { products: Pr
                     <div className={`h-1 bg-gradient-to-r ${color.bar}`} />
                     <div className="flex flex-1 flex-col p-4">
                       <p className={`text-[11px] font-bold uppercase tracking-[0.2em] ${color.text}`}>{product.category}</p>
-                      <h3 className="mt-1 flex-1 font-serif text-xl leading-snug">{product.name}</h3>
+                      <h3 className="mt-1 flex-1 font-serif text-xl leading-snug">
+                        {page ? (
+                          <a href={page} className="transition hover:text-terracotta">
+                            {product.name}
+                          </a>
+                        ) : (
+                          product.name
+                        )}
+                      </h3>
                       {product.size && <p className="mt-1 text-sm text-ink/60">Size: {product.size}</p>}
                       <a
                         href={productEnquiryLink(product)}
@@ -77,6 +87,11 @@ export default function ProductGrid({ products, className = "" }: { products: Pr
                       >
                         Get rate on WhatsApp
                       </a>
+                      {page && (
+                        <a href={page} className="mt-2 text-center text-xs font-semibold text-ink/55 transition hover:text-terracotta">
+                          View full details →
+                        </a>
+                      )}
                     </div>
                   </article>
                 </div>
