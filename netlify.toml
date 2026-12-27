@@ -6,3 +6,7 @@
 
 [build.environment]
   NODE_VERSION = "22"
+
+# Runs the site as a real Next.js app (pages, images, sitemap, product pages)
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
