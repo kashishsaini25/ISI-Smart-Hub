@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Catalog from "@/components/Catalog";
 import CountUp from "@/components/CountUp";
+import ColourPlayground from "@/components/ColourPlayground";
 import CursorGlow from "@/components/CursorGlow";
 import Footer from "@/components/Footer";
 import IntroSplash from "@/components/IntroSplash";
@@ -252,6 +253,9 @@ export default async function Home() {
         <Catalog products={products} />
 
         <Wave top="#0f2f2e" bottom="#f6ead9" />
+
+        {/* ---------------- Colour playground ---------------- */}
+        <ColourPlayground />
 
         {/* ---------------- How to order ---------------- */}
         <section className="relative bg-gradient-to-b from-cream via-[#f3e4cc] to-[#e6ead8] py-24">
