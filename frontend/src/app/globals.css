@@ -295,3 +295,12 @@ body {
 .flip-back {
   transform: rotateY(180deg);
 }
+/* ---------------- Part 10: faster on phones ---------------- */
+/* Phones: keep the colours, but stop the big blurred glows and moving gradients from animating */
+@media (max-width: 768px), (hover: none) {
+  .animate-blob,
+  .animate-gradient,
+  .animate-tile-pan {
+    animation: none !important;
+  }
+}
